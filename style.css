@@ -378,7 +378,7 @@ nav {
     padding: 0 var(--p);
     border: 0;
     background: transparent;
-    font-family: var(--f-data);
+    font-family: var(--f-body);
     font-size: 0.78rem;
     color: var(--ink-2);
 }
@@ -790,7 +790,7 @@ nav {
 .bom thead th {
     padding: 0 calc(var(--p) * 2) var(--p);
     border-bottom: 1.5px solid var(--ink);
-    font-family: var(--f-data);
+    font-family: var(--f-body);
     font-size: 0.75rem;
     font-weight: 400;
     letter-spacing: 0.04em;
@@ -1063,7 +1063,7 @@ nav {
 
 .presentation-badge {
     display: inline;
-    font-family: var(--f-data);
+    font-family: var(--f-body);
     font-size: 0.8rem;
     text-transform: uppercase;
     color: var(--ink);
@@ -1344,7 +1344,7 @@ nav {
     display: inline-flex;
     align-items: center;
     gap: var(--p);
-    font-family: var(--f-data);
+    font-family: var(--f-body);
     font-size: 0.8rem;
     color: var(--ink-2);
 }
@@ -1477,7 +1477,7 @@ nav {
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
-    font-family: var(--f-data);
+    font-family: var(--f-body);
     font-size: 0.72rem;
     color: var(--ink-2);
 }
@@ -1571,7 +1571,7 @@ body.dark-mode .github-stats-container .gh-dark {
     z-index: 7;
     padding: 0 calc(var(--p) * 0.8);
     background: var(--mask);
-    font-family: var(--f-data);
+    font-family: var(--f-body);
     font-size: 0.75rem;
     line-height: 1.3;
     color: var(--ink-2);
@@ -1828,7 +1828,7 @@ footer {
     width: min(100% - 2 * var(--p) * 4, var(--wide));
     margin-inline: auto;
     padding: calc(var(--p) * 4) 0;
-    font-family: var(--f-data);
+    font-family: var(--f-body);
     font-size: 0.75rem;
     text-transform: uppercase;
     color: var(--ink-2);

@@ -78,7 +78,7 @@ All colours live as CSS custom properties in `style.css` (`--mask`, `--mask-rais
 
 ## Typography
 
-Barlow Condensed, uppercase, for names, headings, nav and pad labels: the silkscreen voice. Barlow for running text. JetBrains Mono only for data: dates, reference designators, counts, footer fab notes. Fonts are self-hosted in `Assets/fonts` (latin + latin-ext for Turkish).
+Barlow Condensed, uppercase, for names, headings, nav and pad labels: the silkscreen voice. Barlow for running text. JetBrains Mono only for real data: dates, reference designators, counts, repo meta; never for labels, badges, column heads or the footer. The hero name is an inline SVG wordmark drawn from the Λ logo (lambda A, 45° chamfers, the İ dot is the orange LED); its <title> carries the accessible name. Fonts are self-hosted in `Assets/fonts` (latin + latin-ext for Turkish).
 
 ## Layout
 
