@@ -611,6 +611,38 @@ nav {
     text-transform: uppercase;
 }
 
+/* Copper trace from the CV pad into the parts list */
+.hero-trace {
+    grid-column: 1 / -1;
+    width: 100%;
+    height: calc(var(--p) * 10);
+    margin-top: calc(var(--p) * 3);
+    overflow: visible;
+}
+
+.hero-trace path {
+    fill: none;
+    stroke: var(--copper);
+    stroke-width: 6;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    transition: stroke 0.25s var(--ease-out);
+}
+
+body:not(.logo-intro-active) .hero-trace path {
+    animation: trace-draw 1.4s var(--ease-out) 0.2s forwards;
+}
+
+.board-hero:has(.resume-btn:hover, .resume-btn:focus-visible) .hero-trace path {
+    stroke: var(--gold);
+}
+
+@keyframes trace-draw {
+    to { stroke-dashoffset: 0; }
+}
 /* Wordmark drawn from the logo: lambda A, chamfered corners, the dot of the I is the status LED */
 .wordmark {
     display: block;
@@ -714,7 +746,7 @@ nav {
 
 
 .bom-section {
-    margin-top: calc(var(--p) * 14) !important;
+    margin-top: calc(var(--p) * 4) !important;
 }
 
 .bom-layout {
@@ -1871,6 +1903,10 @@ footer {
         column-gap: calc(var(--p) * 5);
     }
 
+    .hero-trace {
+        display: none;
+    }
+
     .bom-layout {
         grid-template-columns: minmax(0, 1fr);
     }
@@ -2182,6 +2218,10 @@ body.logo-intro-revealing > :not(.logo-intro) {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
+    }
+
+    .hero-trace path {
+        stroke-dashoffset: 0;
     }
 
     ::view-transition-old(root),
