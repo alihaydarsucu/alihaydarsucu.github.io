@@ -144,7 +144,7 @@
 \Needspace{9\baselineskip}
 \entry{Autonomous Room Mapping with a Mobile Robot}{2026}
       {Bumin UGV - T3 Gemstone Internship Project $\mid$ ROS 2, Nav2, Gazebo, Python/C++}{}
-\small\href{https://github.com/alihaydarsucu/t3gemstone-bumin-ika}{GitHub: github.com/alihaydarsucu/t3gemstone-bumin-ika}
+\small\href{https://github.com/alihaydarsucu/t3gemstone-bumin-ika}{GitHub: github.com/alihaydarsucu/t3gemstone-bumin-ika} $\mid$ Later became \href{https://github.com/t3gemstone/ugv-ros}{t3gemstone/ugv-ros}
 \begin{itemize}
   \item Built a modular autonomous exploration stack that detects frontier regions, ranks candidate goals by utility and tracks frontier state across exploration cycles.
   \item Integrated the exploration loop with Nav2 planning, SLAM Toolbox and a browser-based GCS for live monitoring and teleoperation.
@@ -183,12 +183,12 @@
 
 \ifallcv
   \Needspace{8\baselineskip}
-  \entry{Focus and Activity Tracking for Linux}{2025}
-        {FocusPath - C++, Qt, X11, SVG, Linux}{}
-  \small\href{https://github.com/alihaydarsucu/FocusPath}{GitHub: github.com/alihaydarsucu/FocusPath}
+  \entry{Cross-Platform Focus Session Tracker}{2025 - 2026}
+        {FocusPath - C++, Qt, X11/Wayland, Windows, macOS}{}
+  \small\href{https://focuspath.me/}{Website: focuspath.me} $\mid$ \href{https://github.com/alihaydarsucu/FocusPath}{GitHub: github.com/alihaydarsucu/FocusPath}
   \begin{itemize}
-    \item Built a low-level Linux desktop application that captures X11 window events and logs activity as JSONL for focus and distraction analysis.
-    \item Generated SVG timelines, pie charts and usage reports from recorded desktop activity.
+    \item Built a Qt desktop app for focus sessions that tracks the focused window on Linux (X11 and Wayland), Windows and macOS, comparing allowed versus actual app usage.
+    \item Generated session reports with focus rate, distraction timeline and per-app time; shipped AppImage, Windows installer and macOS builds through CI.
   \end{itemize}
   \vspace{2pt}
 
