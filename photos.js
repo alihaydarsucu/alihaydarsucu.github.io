@@ -79,13 +79,13 @@ document.addEventListener('DOMContentLoaded', () => {
     <div class="photo-grid" id="photo-grid" aria-live="polite"></div>
     <nav class="photo-pagination" id="photo-pagination" aria-label="${ui.pageLabel}"></nav>
     <div id="lightbox" class="lightbox" aria-hidden="true">
-      <button class="lb-close" type="button" aria-label="${ui.close}">✕</button>
-      <button class="lb-prev" type="button" aria-label="${ui.previous}">◀</button>
+      <button class="lb-close" type="button" aria-label="${ui.close}"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+      <button class="lb-prev" type="button" aria-label="${ui.previous}"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
       <div class="lb-content">
         <img class="lb-image" alt="" />
         <div class="lb-caption"></div>
       </div>
-      <button class="lb-next" type="button" aria-label="${ui.next}">▶</button>
+      <button class="lb-next" type="button" aria-label="${ui.next}"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
     </div>
   `;
 

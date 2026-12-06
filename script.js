@@ -548,7 +548,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <p class="github-project-description">${repo.description || 'Açıklama bulunmuyor'}</p>
                 <div class="github-project-meta">
                     ${repo.language ? `<span class="github-project-language"><span class="github-project-language-color" style="background-color: ${getLanguageColor(repo.language)}"></span>${repo.language}</span>` : ''}
-                    <span class="github-project-stars">⭐ ${repo.stargazers_count}</span>
+                    <span class="github-project-stars"><i class="far fa-star" aria-hidden="true"></i> ${repo.stargazers_count}</span>
                     <span class="github-project-updated">${formatDate(repo.updated_at)}</span>
                 </div>
             </div>
