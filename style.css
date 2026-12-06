@@ -711,33 +711,10 @@ nav {
     background: var(--led);
 }
 
-/* Terranova warehouse map, uncovered by a BFS wavefront as the page scrolls (script.js) */
-.hero-map {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: minmax(0, 26rem) minmax(0, 22rem);
-    align-items: end;
-    gap: calc(var(--p) * 4);
-    margin: calc(var(--p) * 8) 0 calc(var(--p) * 12);
-}
-
-.hero-map canvas {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 322 / 262;
-    image-rendering: pixelated;
-}
-
-.hero-map-note {
-    font-size: 0.88rem;
-    line-height: 1.5;
-    color: var(--ink-2);
-}
 
 
 .bom-section {
-    margin-top: 0 !important;
+    margin-top: calc(var(--p) * 14) !important;
 }
 
 .bom-layout {
@@ -1559,7 +1536,7 @@ body.dark-mode .github-stats-container .gh-dark {
 }
 
 .photo-hero-selfie { right: 2%; bottom: -2%; width: min(42%, 220px); transform: rotate(-4deg); z-index: 5; }
-.photo-hero-flag { left: -4%; top: -2%; width: min(33%, 170px); transform: rotate(-10deg); z-index: 4; }
+.photo-hero-flag { left: 4%; top: 5%; width: min(33%, 170px); transform: rotate(-10deg); z-index: 4; }
 .photo-hero-cat { left: -8%; bottom: -4%; width: min(36%, 158px); transform: rotate(-6deg); z-index: 6; }
 .photo-hero-building { right: 27%; bottom: 3%; width: min(60%, 330px); transform: rotate(4deg); z-index: 3; }
 .photo-hero-friend { left: 16%; top: 35%; width: min(38%, 165px); transform: rotate(7deg); z-index: 5; }
@@ -1893,11 +1870,6 @@ footer {
         column-gap: calc(var(--p) * 5);
     }
 
-    .hero-map {
-        grid-template-columns: minmax(0, 1fr);
-        max-width: 26rem;
-    }
-
     .bom-layout {
         grid-template-columns: minmax(0, 1fr);
     }
@@ -2020,6 +1992,22 @@ footer {
 
     .photo-hero-visual {
         min-height: 18rem;
+    }
+}
+
+@media (max-width: 720px) {
+    .skill-legend-wrap {
+        position: relative;
+    }
+
+    .skill-legend-help {
+        position: static;
+    }
+
+    .skill-legend-tooltip {
+        left: 0;
+        right: 0;
+        width: auto;
     }
 }
 
