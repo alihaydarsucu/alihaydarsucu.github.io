@@ -737,7 +737,7 @@ nav {
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 1;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
     border-radius: 2px;
 }
@@ -859,8 +859,8 @@ nav {
     position: relative;
     list-style: none;
     counter-reset: pin;
-    max-width: 44rem;
-    padding: calc(var(--p) * 2) calc(var(--p) * 3);
+    max-width: 52rem;
+    padding: calc(var(--p) * 3) calc(var(--p) * 4);
     border: 1px solid var(--ink-2);
     border-radius: 2px;
 }
@@ -870,7 +870,8 @@ nav {
     grid-template-columns: calc(var(--p) * 3) calc(var(--p) * 16) minmax(0, 1fr);
     align-items: center;
     gap: calc(var(--p) * 2);
-    padding: calc(var(--p) * 1.5) 0;
+    padding: calc(var(--p) * 2.2) 0;
+    font-size: 1.08rem;
     counter-increment: pin;
 }
 
@@ -893,7 +894,7 @@ nav {
 
 .pin-label {
     font-family: var(--f-display);
-    font-size: 1.05rem;
+    font-size: 1.15rem;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -2187,4 +2188,25 @@ body.logo-intro-revealing > :not(.logo-intro) {
     ::view-transition-new(root) {
         animation: none !important;
     }
+}
+
+/* Dark board: logos sit straight on the mask instead of on a light plate */
+body.dark-mode .skill-card > img,
+body.dark-mode .skill-card > i {
+    background: transparent;
+}
+
+body.dark-mode .skill-card > i {
+    color: var(--ink);
+}
+
+/* Single-colour dark marks are flipped so they read on navy; hue-rotate keeps accent colours close */
+body.dark-mode .skill-card > img:is([src*="bash-original"], [src*="ros.png"], [src*="langchain"], [src*="ardu_logo"], [src*="mavlink"], [src*="ST_logo"]) {
+    filter: invert(1) hue-rotate(180deg);
+}
+
+/* Logos shipped on an opaque white square: flip, then screen away the now-black square */
+body.dark-mode .skill-card > img:is([src*="avatars.githubusercontent"], [src*="meta.webp"]) {
+    filter: invert(1) hue-rotate(180deg);
+    mix-blend-mode: screen;
 }
