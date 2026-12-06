@@ -21,12 +21,12 @@
 :root {
     --p: 0.6rem;
 
-    --mask: #f3f2ec;
-    --mask-raised: #fbfaf6;
-    --copper: #e2dfd4;
+    --mask: #eceff1;
+    --mask-raised: #f7f9fa;
+    --copper: #d9dfe3;
     --ink: #15181c;
-    --ink-2: #4a4f57;
-    --line: #c9c6bb;
+    --ink-2: #474e57;
+    --line: #c2c9cf;
     --gold: #c99a3c;
     --gold-hi: #dcb25a;
     --gold-text: #865f12;
@@ -671,12 +671,6 @@ nav {
     flex: none;
     border-radius: 50%;
     background: var(--led);
-    animation: led-blink 2.4s ease-in-out infinite;
-}
-
-@keyframes led-blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.35; }
 }
 
 /* Copper trace from the CV pad into the parts list */
@@ -2092,10 +2086,6 @@ body.logo-intro-revealing > :not(.logo-intro) {
 
     .hero-trace path {
         stroke-dashoffset: 0;
-    }
-
-    .led {
-        animation: none;
     }
 
     ::view-transition-old(root),
