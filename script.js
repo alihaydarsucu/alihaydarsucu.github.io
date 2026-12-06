@@ -81,7 +81,6 @@ document.addEventListener('DOMContentLoaded', function() {
         setupMobileMenu();
         setupBackToTop();
         setupLanguageSwitcher();
-        setupCVDownload();
         setupExperienceReadMoreButtons();
         setupProjectGalleries();
         setupBomPreview();
@@ -317,13 +316,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    function setupCVDownload() {
-        const cvBtn = document.getElementById('cv-download-btn');
-        if (cvBtn) {
-            updateCVLink();
-        }
-    }
-
     function setupExperienceReadMoreButtons() {
         const isTurkish = document.documentElement.lang === 'tr' || window.location.pathname.includes('/deneyim');
 
@@ -480,46 +472,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
             showSlide(0);
         });
-    }
-
-    function updateCVLink() {
-        // Try to get the latest CV file from Assets directory
-        const cvBtn = document.getElementById('cv-download-btn');
-        if (!cvBtn) return;
-
-        // Check for newer CV files via GitHub API
-        fetch('https://api.github.com/repos/alihaydarsucu/alihaydarsucu.github.io/contents/Assets')
-            .then(response => response.json())
-            .then(files => {
-                // Find the most recent CV file
-                const cvFiles = files.filter(file =>
-                    /^AliHaydarSucu_CV_\d{2}_\d{2}_\d{4}\.pdf$/.test(file.name)
-                );
-                
-                if (cvFiles.length > 0) {
-                    cvFiles.sort((a, b) => {
-                        const [, dayA, monthA, yearA] = a.name.match(/_(\d{2})_(\d{2})_(\d{4})\.pdf$/);
-                        const [, dayB, monthB, yearB] = b.name.match(/_(\d{2})_(\d{2})_(\d{4})\.pdf$/);
-                        return new Date(`${yearB}-${monthB}-${dayB}`) - new Date(`${yearA}-${monthA}-${dayA}`);
-                    });
-                    const latestCV = cvFiles[0];
-                    cvBtn.href = `Assets/${latestCV.name}`;
-                    
-                    // Update the note with last update time
-                    const cvNote = document.querySelector('.cv-note');
-                    if (cvNote) {
-                        const lastUpdate = new Date().toLocaleDateString('en-US', {
-                            year: 'numeric',
-                            month: 'short',
-                            day: 'numeric'
-                        });
-                        cvNote.innerHTML = `<i class="fas fa-sync-alt"></i> CV automatically updated - Last: ${lastUpdate}`;
-                    }
-                }
-            })
-            .catch(error => {
-                console.log('Using default CV link');
-            });
     }
 
     // GitHub Projects fonksiyonları
