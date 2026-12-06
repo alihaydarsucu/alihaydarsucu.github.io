@@ -4825,3 +4825,12 @@ body.dark-mode .logo-intro-mark {
         animation: none !important;
     }
 }
+
+.project-content p a {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+.project-content p a:hover {
+    color: var(--primary-dark);
+}
