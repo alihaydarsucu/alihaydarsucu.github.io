@@ -151,7 +151,7 @@
 
     <main class="container" role="main">
         <section id="skills" role="region" aria-labelledby="skills-heading">
-            <h2 class="section-title" id="skills-heading">My Skills</h2>
+            <h1 class="section-title" id="skills-heading">My Skills</h1>
 
             <!-- Legend -->
             <div class="skill-legend-wrap">
@@ -330,18 +330,30 @@
             
             <!-- GitHub Profile Summary Cards -->
             <div class="github-stats-container" role="region" aria-label="GitHub Statistics">
-                <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alihaydarsucu&theme=nightowl" 
+                <img class="gh-light" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alihaydarsucu&theme=github" 
+                     alt="GitHub contribution graph and activity overview" 
+                     loading="lazy"
+                     onerror="this.style.display='none'; console.error('Failed to load GitHub profile summary');">
+                <img class="gh-dark" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alihaydarsucu&theme=github_dark" 
                      alt="GitHub contribution graph and activity overview" 
                      loading="lazy"
                      onerror="this.style.display='none'; console.error('Failed to load GitHub profile summary');">
             </div>
             
             <div class="github-stats-container" role="region" aria-label="GitHub Statistics Details">
-                <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alihaydarsucu&theme=nightowl" 
+                <img class="gh-light" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alihaydarsucu&theme=github" 
                      alt="GitHub statistics showing total stars, commits, pull requests, and issues" 
                      loading="lazy"
                      onerror="this.style.display='none'; console.error('Failed to load GitHub stats');">
-                <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alihaydarsucu&theme=nightowl" 
+                <img class="gh-dark" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alihaydarsucu&theme=github_dark" 
+                     alt="GitHub statistics showing total stars, commits, pull requests, and issues" 
+                     loading="lazy"
+                     onerror="this.style.display='none'; console.error('Failed to load GitHub stats');">
+                <img class="gh-light" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alihaydarsucu&theme=github" 
+                     alt="Most used programming languages by repository count" 
+                     loading="lazy"
+                     onerror="this.style.display='none'; console.error('Failed to load language stats');">
+                <img class="gh-dark" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alihaydarsucu&theme=github_dark" 
                      alt="Most used programming languages by repository count" 
                      loading="lazy"
                      onerror="this.style.display='none'; console.error('Failed to load language stats');">
@@ -349,7 +361,11 @@
             
             <!-- GitHub Streak Stats -->
             <div class="github-stats-container" role="region" aria-label="GitHub Contribution Streak">
-                <img src="https://github-readme-streak-stats.herokuapp.com/?user=alihaydarsucu&theme=nightowl&hide_border=true" 
+                <img class="gh-light" src="https://github-readme-streak-stats.herokuapp.com/?user=alihaydarsucu&theme=default&hide_border=true" 
+                     alt="GitHub contribution streak showing current and longest streak" 
+                     loading="lazy"
+                     onerror="this.style.display='none'; console.error('Failed to load streak stats');">
+                <img class="gh-dark" src="https://github-readme-streak-stats.herokuapp.com/?user=alihaydarsucu&theme=dark&hide_border=true" 
                      alt="GitHub contribution streak showing current and longest streak" 
                      loading="lazy"
                      onerror="this.style.display='none'; console.error('Failed to load streak stats');">

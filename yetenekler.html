@@ -150,7 +150,7 @@
 
     <main class="container" role="main">
         <section id="skills" role="region" aria-labelledby="skills-heading">
-            <h2 class="section-title" id="skills-heading">Yeteneklerim</h2>
+            <h1 class="section-title" id="skills-heading">Yeteneklerim</h1>
 
             <!-- Legend -->
             <div class="skill-legend-wrap">
@@ -329,18 +329,30 @@
             
             <!-- GitHub Profile Summary Cards -->
             <div class="github-stats-container" role="region" aria-label="GitHub İstatistikleri">
-                <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alihaydarsucu&theme=nightowl" 
+                <img class="gh-light" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alihaydarsucu&theme=github" 
+                     alt="GitHub katkı grafiği ve aktivite özeti" 
+                     loading="lazy"
+                     onerror="this.style.display='none'; console.error('GitHub profil özeti yüklenemedi');">
+                <img class="gh-dark" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alihaydarsucu&theme=github_dark" 
                      alt="GitHub katkı grafiği ve aktivite özeti" 
                      loading="lazy"
                      onerror="this.style.display='none'; console.error('GitHub profil özeti yüklenemedi');">
             </div>
             
             <div class="github-stats-container" role="region" aria-label="GitHub İstatistik Detayları">
-                <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alihaydarsucu&theme=nightowl" 
+                <img class="gh-light" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alihaydarsucu&theme=github" 
                      alt="Toplam yıldız, commit, pull request ve issue sayılarını gösteren GitHub istatistikleri" 
                      loading="lazy"
                      onerror="this.style.display='none'; console.error('GitHub istatistikleri yüklenemedi');">
-                <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alihaydarsucu&theme=nightowl" 
+                <img class="gh-dark" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alihaydarsucu&theme=github_dark" 
+                     alt="Toplam yıldız, commit, pull request ve issue sayılarını gösteren GitHub istatistikleri" 
+                     loading="lazy"
+                     onerror="this.style.display='none'; console.error('GitHub istatistikleri yüklenemedi');">
+                <img class="gh-light" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alihaydarsucu&theme=github" 
+                     alt="Repo sayısına göre en çok kullanılan programlama dilleri" 
+                     loading="lazy"
+                     onerror="this.style.display='none'; console.error('Dil istatistikleri yüklenemedi');">
+                <img class="gh-dark" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alihaydarsucu&theme=github_dark" 
                      alt="Repo sayısına göre en çok kullanılan programlama dilleri" 
                      loading="lazy"
                      onerror="this.style.display='none'; console.error('Dil istatistikleri yüklenemedi');">
@@ -348,7 +360,11 @@
             
             <!-- GitHub Streak Stats -->
             <div class="github-stats-container" role="region" aria-label="GitHub Katkı Serisi">
-                <img src="https://github-readme-streak-stats.herokuapp.com/?user=alihaydarsucu&theme=nightowl&hide_border=true" 
+                <img class="gh-light" src="https://github-readme-streak-stats.herokuapp.com/?user=alihaydarsucu&theme=default&hide_border=true" 
+                     alt="Mevcut ve en uzun seriyi gösteren GitHub katkı serisi" 
+                     loading="lazy"
+                     onerror="this.style.display='none'; console.error('Seri istatistikleri yüklenemedi');">
+                <img class="gh-dark" src="https://github-readme-streak-stats.herokuapp.com/?user=alihaydarsucu&theme=dark&hide_border=true" 
                      alt="Mevcut ve en uzun seriyi gösteren GitHub katkı serisi" 
                      loading="lazy"
                      onerror="this.style.display='none'; console.error('Seri istatistikleri yüklenemedi');">
