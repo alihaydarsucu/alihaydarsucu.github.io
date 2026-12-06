@@ -611,6 +611,26 @@ nav {
     text-transform: uppercase;
 }
 
+/* Wordmark drawn from the logo: lambda A, chamfered corners, the dot of the I is the status LED */
+.wordmark {
+    display: block;
+    width: min(100%, 36rem);
+    height: auto;
+    overflow: visible;
+}
+
+.wordmark-ink {
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 18;
+    stroke-linejoin: bevel;
+    stroke-linecap: butt;
+}
+
+.wordmark-led {
+    fill: var(--led);
+}
+
 .hero-role {
     margin-top: calc(var(--p) * 2);
     font-family: var(--f-display);
@@ -691,41 +711,72 @@ nav {
     background: var(--led);
 }
 
-/* Copper trace from the CV pad into the parts list */
-.hero-trace {
+/* Terranova warehouse map, uncovered by a BFS wavefront as the page scrolls (script.js) */
+.hero-map {
     grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 26rem) minmax(0, 22rem);
+    align-items: end;
+    gap: calc(var(--p) * 4);
+    margin: calc(var(--p) * 8) 0 calc(var(--p) * 12);
+}
+
+.hero-map canvas {
+    display: block;
     width: 100%;
-    height: calc(var(--p) * 10);
-    margin-top: calc(var(--p) * 3);
-    overflow: visible;
+    height: auto;
+    aspect-ratio: 322 / 262;
+    image-rendering: pixelated;
 }
 
-.hero-trace path {
-    fill: none;
-    stroke: var(--copper);
-    stroke-width: 6;
-    stroke-linejoin: round;
-    stroke-linecap: round;
-    vector-effect: non-scaling-stroke;
-    stroke-dasharray: 1;
-    stroke-dashoffset: 1;
-    transition: stroke 0.25s var(--ease-out);
+.hero-map-note {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--ink-2);
 }
 
-body:not(.logo-intro-active) .hero-trace path {
-    animation: trace-draw 1.4s var(--ease-out) 0.2s forwards;
-}
-
-.board-hero:has(.resume-btn:hover, .resume-btn:focus-visible) .hero-trace path {
-    stroke: var(--gold);
-}
-
-@keyframes trace-draw {
-    to { stroke-dashoffset: 0; }
-}
 
 .bom-section {
     margin-top: 0 !important;
+}
+
+.bom-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    gap: calc(var(--p) * 5);
+    align-items: start;
+}
+
+/* Hovering a BOM row places that part's photo into this footprint */
+.bom-preview {
+    position: sticky;
+    top: calc(var(--p) * 14);
+    padding: calc(var(--p) * 1.5);
+    border: 1px solid var(--line);
+    border-radius: 2px;
+}
+
+.bom-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+.bom-preview figcaption {
+    margin-top: var(--p);
+    font-size: 0.85rem;
+    color: var(--ink-2);
+}
+
+.bom-preview.is-placing img {
+    animation: part-place 0.32s var(--ease-out);
+}
+
+@keyframes part-place {
+    from { opacity: 0.2; transform: translateY(-6px) scale(1.03); }
 }
 
 /* ---------- Home: bill of materials ---------- */
@@ -1842,7 +1893,16 @@ footer {
         column-gap: calc(var(--p) * 5);
     }
 
-    .hero-trace {
+    .hero-map {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 26rem;
+    }
+
+    .bom-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .bom-preview {
         display: none;
     }
 
@@ -2133,10 +2193,6 @@ body.logo-intro-revealing > :not(.logo-intro) {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
-    }
-
-    .hero-trace path {
-        stroke-dashoffset: 0;
     }
 
     ::view-transition-old(root),

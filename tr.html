@@ -163,7 +163,7 @@
     <main class="container" role="main">
         <section id="about" class="board-hero" aria-labelledby="about-heading">
             <div class="hero-copy">
-                <h1 id="about-heading" class="hero-name"><span lang="tr">Ali Haydar Sucu</span></h1>
+                <h1 id="about-heading" class="hero-name"><svg class="wordmark" viewBox="-2 -44 1157 146" role="img" aria-labelledby="wordmark-title" focusable="false"><title id="wordmark-title">Ali Haydar Sucu</title><path class="wordmark-ink" d="M9 91 L46 9 L83 91 M113 9 L113 91 L164 91 M194 9 L194 91 M252 9 L252 91 M308 9 L308 91 M252 50 L308 50 M338 91 L375 9 L412 91 M442 9 L470 50 L498 9 M470 50 L470 91 M528 9 L528 91 L562 91 L584 69 L584 31 L562 9 Z M614 91 L651 9 L688 91 M718 91 L718 9 L754 9 L772 27 L772 37 L754 55 L718 55 M749 55 L776 91 M888 9 L852 9 L834 27 L834 32 L852 50 L870 50 L888 68 L888 73 L870 91 L834 91 M918 9 L918 69 L940 91 L952 91 L974 69 L974 9 M1058 9 L1026 9 L1004 31 L1004 69 L1026 91 L1058 91 M1088 9 L1088 69 L1110 91 L1122 91 L1144 69 L1144 9" /><rect class="wordmark-led" x="184" y="-34" width="20" height="20" rx="3" /></svg></h1>
                 <p class="hero-role">İnsansız araçlar için gömülü ve ROS&nbsp;2 yazılımı.</p>
                 <p class="hero-lede"><a href="https://aybu.edu.tr">AYBÜ</a>'de Bilgisayar Mühendisliği öğrencisiyim. STM32 için gömülü yazılım, kara ve deniz araçları için ROS&nbsp;2 / Nav2 otonomisi ve LLM tabanlı asistanlar geliştiriyorum. Hedefim Türk savunma sanayisinde Gömülü Yapay Zekâ Mühendisi olmak.</p>
                 <div class="hero-actions">
@@ -176,29 +176,31 @@
                     </a>
                 </div>
             </div>
-            <figure class="u1" data-ref="U1">
+            <figure class="u1">
                 <img src="/Images/Profile.svg" alt="Ali Haydar Sucu profil fotoğrafı" width="320" height="320">
-                <figcaption class="led-line"><span class="led" aria-hidden="true"></span> Bilgisayar Mühendisliği lisans, AYBÜ, 2028 (beklenen)</figcaption>
+                <figcaption class="led-line">Bilgisayar Mühendisliği lisans, AYBÜ, 2028 (beklenen)</figcaption>
             </figure>
-            <svg class="hero-trace" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-                <path pathLength="1" d="M60 0 V40 L100 80 H880 L920 120" />
-            </svg>
+            <div class="hero-map">
+                <canvas width="322" height="262" data-map="/Images/Projects/terranova-warehouse-map.png" aria-hidden="true"></canvas>
+                <p class="hero-map-note">Terranova İKA takımının depo haritası (SLAM Toolbox, Nav2); sayfa kaydıkça robotun başlangıç hücresinden yayılan genişlik öncelikli bir dalgayla açılıyor.</p>
+            </div>
         </section>
 
         <section id="work" class="bom-section" aria-labelledby="work-heading">
             <h2 class="section-title" id="work-heading">Öne çıkan işler</h2>
+            <div class="bom-layout">
             <table class="bom">
                 <thead>
                     <tr><th scope="col">Ref</th><th scope="col">Proje</th><th scope="col">Ne yaptım</th><th scope="col">Kanıt</th></tr>
                 </thead>
                 <tbody>
-                    <tr>
+                    <tr data-photo="/Images/Projects/pusula-vehicle.webp">
                         <td class="bom-ref">U1</td>
                         <th scope="row">Göksu İDA<span>PUSULA takımı, 2024–2025</span></th>
                         <td>NVIDIA Jetson üzerinde LiDAR, ZED&nbsp;2, Pixhawk ve GPS ile ROS&nbsp;2 navigasyonu. Teknofest Mavi Vatan finalisti, 284 takım arasında 10.</td>
                         <td class="bom-proof"><a href="https://drdogrulama.sanayi.gov.tr/tr/verify/99224018259565/">Sertifika</a></td>
                     </tr>
-                    <tr>
+                    <tr data-photo="/Images/Projects/mapping-vehicle.webp">
                         <td class="bom-ref">U2</td>
                         <th scope="row">Bumin İKA<span>T3 Gemstone stajı, 2026</span></th>
                         <td>ROS&nbsp;2, Nav2 ve SLAM Toolbox ile frontier tabanlı iç mekân haritalama. Sonradan <a href="https://github.com/t3gemstone/ugv-ros">t3gemstone/ugv-ros</a> oldu.</td>
@@ -210,19 +212,19 @@
                         <td>Beş kişilik ekipte yaklaşık 500 kartın paketleme öncesi kalite kontrolü; TTL, multimetre, osiloskop ve süreklilik testleri.</td>
                         <td class="bom-proof"><a href="/deneyim">Deneyim</a></td>
                     </tr>
-                    <tr>
+                    <tr data-photo="/Images/Projects/ayaz-live-deployment.webp">
                         <td class="bom-ref">U4</td>
                         <th scope="row">Ayaz<span>AYBÜ ÖĞMER, 2025–2026</span></th>
                         <td>Llama tabanlı doküman asistanının geliştirmesini yönettim; kampüste herkese açık bir kioskta çalışıyor.</td>
                         <td class="bom-proof"><a href="https://www.youtube.com/watch?v=D_Np0BmG9SI">Video</a></td>
                     </tr>
-                    <tr>
+                    <tr data-photo="/Images/Projects/terranova-ugv-model.webp">
                         <td class="bom-ref">U5</td>
                         <th scope="row">Terranova İKA<span>Şubat – Temmuz 2026</span></th>
                         <td>Altı tekerlekli gezgin için Gazebo dünyaları, tarayıcı tabanlı yer kontrol istasyonu ve ROS&nbsp;2 sensör düğümleri.</td>
                         <td class="bom-proof"><a href="https://terranova.fly.dev/">Web sitesi</a></td>
                     </tr>
-                    <tr>
+                    <tr data-photo="/Images/Projects/focuspath.webp">
                         <td class="bom-ref">U6</td>
                         <th scope="row">FocusPath<span>2025–2026</span></th>
                         <td>Linux, Windows ve macOS için Qt tabanlı odak oturumu uygulaması.</td>
@@ -230,12 +232,14 @@
                     </tr>
                 </tbody>
             </table>
+            <figure class="bom-preview" data-ref="U1" aria-hidden="true"><img src="/Images/Projects/pusula-vehicle.webp" alt="" width="320" height="320" loading="lazy"><figcaption>Göksu İDA</figcaption></figure>
+            </div>
             <p class="bom-more"><a href="/projeler">Tüm projeler ve sertifikalar</a> · <a href="/deneyim">Deneyim</a> · <a href="/yetenekler">Yetenekler</a> · <a href="/fotograflar">Fotoğraflar</a></p>
         </section>
 
         <section id="contact" aria-labelledby="contact-heading">
             <h2 class="section-title" id="contact-heading">İletişim</h2>
-            <ol class="pin-header" data-ref="J1">
+            <ol class="pin-header">
                 <li><span class="pin-label">E-posta</span><a href="mailto:alihaydarsucu@gmail.com">alihaydarsucu@gmail.com</a></li>
                 <li><span class="pin-label">GitHub</span><a href="https://github.com/alihaydarsucu" target="_blank" rel="noopener noreferrer">github.com/alihaydarsucu</a></li>
                 <li><span class="pin-label">LinkedIn</span><a href="https://linkedin.com/in/ali-haydar-sucu" target="_blank" rel="noopener noreferrer">linkedin.com/in/ali-haydar-sucu</a></li>
