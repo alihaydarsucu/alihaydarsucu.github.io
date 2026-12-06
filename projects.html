@@ -243,14 +243,22 @@
                     </div>
                 </div>
                 <div class="project-card" role="article">
-                    <div class="project-image">
-                        <img src="/Images/Projects/focuspath.webp" alt="" aria-hidden="true" loading="lazy">
+                    <div class="project-gallery" data-project-gallery tabindex="0" aria-label="FocusPath images">
+                        <div class="project-gallery-slides">
+                            <img class="project-gallery-slide is-active" src="/Images/Projects/focuspath.webp" alt="FocusPath session report" loading="lazy">
+                            <img class="project-gallery-slide" src="/Images/Projects/focuspath-dashboard.webp" alt="FocusPath dashboard" loading="lazy">
+                            <img class="project-gallery-slide" src="/Images/Projects/focuspath-session.webp" alt="FocusPath running focus session" loading="lazy">
+                        </div>
+                        <button class="project-gallery-control project-gallery-prev" type="button" aria-label="Previous image"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                        <button class="project-gallery-control project-gallery-next" type="button" aria-label="Next image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+                        <span class="project-gallery-counter" aria-live="polite">1 / 3</span>
                     </div>
                     <div class="project-content">
                         <h3>FocusPath</h3>
-                        <p>A Qt-based focus tracking application for Linux/X11 that measures productivity by comparing intended vs actual app usage. Records window changes, detects distractions, and generates SVG analytics reports.</p>
+                        <p>A Qt desktop app for focus sessions on Linux, Windows and macOS. Pick the apps a session allows and set a timer; FocusPath tracks which app has focus and reports how much of the session stayed on task and what pulled you away.</p>
                         <div class="project-link-container">
                             <a href="https://github.com/alihaydarsucu/FocusPath" class="project-link" aria-label="View FocusPath project on GitHub">View Project</a>
+                            <a href="https://focuspath.me/" class="website" target="_blank" rel="noopener noreferrer" aria-label="Visit FocusPath website">Visit Website</a>
                         </div>
                     </div>
                 </div>
