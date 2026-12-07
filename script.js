@@ -421,7 +421,16 @@ document.addEventListener('DOMContentLoaded', function() {
             let currentIndex = 0;
             let returnTimer = null;
 
+            // Hidden slides ship as data-src; fetch them once the visitor shows interest in this gallery
+            const loadDeferredSlides = () => slides.forEach(slide => {
+                if (slide.dataset.src) {
+                    slide.src = slide.dataset.src;
+                    slide.removeAttribute('data-src');
+                }
+            });
+
             const showSlide = (index, direction = null) => {
+                if (index !== 0) loadDeferredSlides();
                 currentIndex = (index + slides.length) % slides.length;
                 slides.forEach((slide, slideIndex) => {
                     const active = slideIndex === currentIndex;
@@ -455,7 +464,11 @@ document.addEventListener('DOMContentLoaded', function() {
                 showSlide(currentIndex + 1, 'next');
                 scheduleReturnToMain();
             });
-            gallery.addEventListener('pointerenter', clearReturnTimer);
+            gallery.addEventListener('pointerenter', () => {
+                clearReturnTimer();
+                loadDeferredSlides();
+            });
+            gallery.addEventListener('focusin', loadDeferredSlides);
             gallery.addEventListener('pointerleave', () => {
                 if (currentIndex !== 0) scheduleReturnToMain();
             });
