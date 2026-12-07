@@ -1541,7 +1541,8 @@ body.dark-mode .github-stats-container .gh-dark {
 
 .photo-hero-visual {
     position: relative;
-    min-height: 26rem;
+    /* fixed shape + %-only cutouts: the collage looks identical at every width */
+    aspect-ratio: 1;
     border: 1px solid var(--ink-2);
     border-radius: 2px;
     isolation: isolate;
@@ -1563,16 +1564,17 @@ body.dark-mode .github-stats-container .gh-dark {
 
 .photo-hero-cutout {
     position: absolute;
+    height: auto;
     object-fit: contain;
     filter: drop-shadow(0 10px 14px rgb(0 0 0 / 0.25));
     pointer-events: none;
 }
 
-.photo-hero-selfie { right: 2%; bottom: -2%; width: min(42%, 220px); transform: rotate(-4deg); z-index: 5; }
-.photo-hero-flag { left: 4%; top: 5%; width: min(33%, 170px); transform: rotate(-10deg); z-index: 4; }
-.photo-hero-cat { left: -8%; bottom: -4%; width: min(36%, 158px); transform: rotate(-6deg); z-index: 6; }
-.photo-hero-building { right: 27%; bottom: 3%; width: min(60%, 330px); transform: rotate(4deg); z-index: 3; }
-.photo-hero-friend { left: 16%; top: 35%; width: min(38%, 165px); transform: rotate(7deg); z-index: 5; }
+.photo-hero-selfie { right: 2%; bottom: -2%; width: 42%; transform: rotate(-4deg); z-index: 5; }
+.photo-hero-flag { left: 4%; top: 5%; width: 33%; transform: rotate(-10deg); z-index: 4; }
+.photo-hero-cat { left: -8%; bottom: -4%; width: 31%; transform: rotate(-6deg); z-index: 6; }
+.photo-hero-building { right: 27%; bottom: 3%; width: 60%; transform: rotate(4deg); z-index: 3; }
+.photo-hero-friend { left: 16%; top: 35%; width: 32%; transform: rotate(7deg); z-index: 5; }
 
 .photo-hero-badge {
     position: absolute;
@@ -1927,10 +1929,6 @@ footer {
         grid-template-columns: minmax(0, 1fr);
     }
 
-    .photo-hero-visual {
-        min-height: 21rem;
-    }
-
     .photo-item img {
         height: 16rem;
     }
@@ -2025,10 +2023,6 @@ footer {
     .photo-item img {
         width: 100%;
         height: auto;
-    }
-
-    .photo-hero-visual {
-        min-height: 18rem;
     }
 }
 
