@@ -153,28 +153,9 @@
             <h2 class="section-title" id="projects-heading">Featured Projects</h2>
             <div class="projects-container" role="list" aria-label="Featured projects">
                 <div class="project-card" role="article">
-                    <div class="project-gallery" data-project-gallery tabindex="0" aria-label="Pusula GCS images">
-                        <div class="project-gallery-slides">
-                            <img class="project-gallery-slide is-active" src="/Images/Projects/pusula-gcs.webp" alt="Pusula GCS main screen" fetchpriority="high" decoding="async" width="1400" height="788">
-                            <img class="project-gallery-slide" data-src="/Images/Projects/pusula-vehicle.webp" alt="Pusula unmanned surface vehicle" loading="lazy" decoding="async" width="1400" height="938">
-                            <img class="project-gallery-slide" data-src="/Images/Projects/pusula-flowchart.webp" alt="Pusula mission flowchart" loading="lazy" decoding="async" width="1448" height="767">
-                        </div>
-                        <button class="project-gallery-control project-gallery-prev" type="button" aria-label="Previous image"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
-                        <button class="project-gallery-control project-gallery-next" type="button" aria-label="Next image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
-                        <span class="project-gallery-counter" aria-live="polite">1 / 3</span>
-                    </div>
-                    <div class="project-content">
-                        <h3>Pusula GCS</h3>
-                        <p>Custom-built Ground Control Station software for real-time communication with unmanned surface vehicle (USV). Features include telemetry, mission planning, and interactive mapping.</p>
-                        <div class="project-link-container">
-                            <a href="https://github.com/abdullah-aksoy/Pusula-GCS" class="project-link" aria-label="View Pusula GCS project on GitHub">View Project</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card" role="article">
                     <div class="project-gallery" data-project-gallery tabindex="0" aria-label="Ayaz Internal AI Assistant images">
                         <div class="project-gallery-slides">
-                            <img class="project-gallery-slide is-active" src="/Images/Projects/ayaz_buraitech.webp" alt="Ayaz Internal AI Assistant" loading="lazy" decoding="async" width="1920" height="1080">
+                            <img class="project-gallery-slide is-active" src="/Images/Projects/ayaz_buraitech.webp" alt="Ayaz Internal AI Assistant" fetchpriority="high" decoding="async" width="1920" height="1080">
                             <img class="project-gallery-slide" data-src="/Images/Projects/ayaz-live-deployment.webp" alt="Ayaz live deployment screen" loading="lazy" decoding="async" width="1200" height="900">
                             <img class="project-gallery-slide" data-src="/Images/Projects/ayaz-admin-panel.webp" alt="Ayaz admin panel" loading="lazy" decoding="async" width="1280" height="839">
                         </div>
@@ -188,6 +169,25 @@
                         <div class="project-link-container">
                             <a href="https://github.com/alihaydarsucu/burai-tech" class="project-link" aria-label="View Ayaz demo codes on GitHub">Demo Codes</a>
                             <a href="https://www.youtube.com/watch?v=D_Np0BmG9SI" class="website" target="_blank" rel="noopener noreferrer" aria-label="Watch Ayaz demo video">Video</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" role="article">
+                    <div class="project-gallery" data-project-gallery tabindex="0" aria-label="Pusula GCS images">
+                        <div class="project-gallery-slides">
+                            <img class="project-gallery-slide is-active" src="/Images/Projects/pusula-gcs.webp" alt="Pusula GCS main screen" decoding="async" width="1400" height="788">
+                            <img class="project-gallery-slide" data-src="/Images/Projects/pusula-vehicle.webp" alt="Pusula unmanned surface vehicle" loading="lazy" decoding="async" width="1400" height="938">
+                            <img class="project-gallery-slide" data-src="/Images/Projects/pusula-flowchart.webp" alt="Pusula mission flowchart" loading="lazy" decoding="async" width="1448" height="767">
+                        </div>
+                        <button class="project-gallery-control project-gallery-prev" type="button" aria-label="Previous image"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                        <button class="project-gallery-control project-gallery-next" type="button" aria-label="Next image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+                        <span class="project-gallery-counter" aria-live="polite">1 / 3</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Pusula GCS</h3>
+                        <p>Custom-built Ground Control Station software for real-time communication with the Göksu unmanned surface vehicle (USV). Features include telemetry, mission planning, and interactive mapping.</p>
+                        <div class="project-link-container">
+                            <a href="https://github.com/abdullah-aksoy/Pusula-GCS" class="project-link" aria-label="View Pusula GCS project on GitHub">View Project</a>
                         </div>
                     </div>
                 </div>
@@ -212,6 +212,18 @@
                     </div>
                 </div>
                 <div class="project-card" role="article">
+                    <div class="project-image">
+                        <img src="/Images/Projects/cortex-a53-llm-roofline.webp" alt="Prefill and decode speed of Qwen2.5-1.5B on T3 Gemstone O1 at 3 and 4 threads, next to the T3 Gemstone O1, Arduino UNO Q and STM32 Nucleo boards" loading="lazy" decoding="async" width="1600" height="1000">
+                    </div>
+                    <div class="project-content">
+                        <h3>Cortex-A53 LLM Roofline</h3>
+                        <p>What limits quantized LLM decoding on in-order Cortex-A53 cores: memory bandwidth or dequantization? A reproducible llama.cpp benchmark harness on T3 Gemstone O1 and Arduino UNO Q, STM32 + INA219 energy logging, and an extended roofline model. In progress, 2026.</p>
+                        <div class="project-link-container">
+                            <a href="https://github.com/alihaydarsucu/cortex-a53-llm-roofline" class="project-link" aria-label="View Cortex-A53 LLM Roofline project on GitHub">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" role="article">
                     <div class="project-gallery" data-project-gallery tabindex="0" aria-label="Terranova UGV images">
                         <div class="project-gallery-slides">
                             <img class="project-gallery-slide is-active" src="/Images/Projects/terranova-simulation-1.webp" alt="Terranova simulation view one" loading="lazy" decoding="async" width="1400" height="698">
@@ -232,13 +244,13 @@
                 </div>
                 <div class="project-card" role="article">
                     <div class="project-image">
-                        <img src="/Images/Projects/cortex-a53-llm-roofline.webp" alt="Prefill and decode speed of Qwen2.5-1.5B on T3 Gemstone O1 at 3 and 4 threads, next to the T3 Gemstone O1, Arduino UNO Q and STM32 Nucleo boards" loading="lazy" decoding="async" width="1600" height="1000">
+                        <img src="/Images/Projects/stm32f103-practices.webp" alt="" aria-hidden="true" loading="lazy" onerror="this.src='/Images/Projects/blank.webp'" decoding="async" width="1400" height="875">
                     </div>
                     <div class="project-content">
-                        <h3>Cortex-A53 LLM Roofline</h3>
-                        <p>What limits quantized LLM decoding on in-order Cortex-A53 cores: memory bandwidth or dequantization? A reproducible llama.cpp benchmark harness on T3 Gemstone O1 and Arduino UNO Q, STM32 + INA219 energy logging, and an extended roofline model. In progress, 2026.</p>
+                        <h3>STM32F103 Practices</h3>
+                        <p>Bare-metal and RTOS-based embedded software practice projects using STM32F103 microcontroller.</p>
                         <div class="project-link-container">
-                            <a href="https://github.com/alihaydarsucu/cortex-a53-llm-roofline" class="project-link" aria-label="View Cortex-A53 LLM Roofline project on GitHub">View Project</a>
+                            <a href="https://github.com/alihaydarsucu/stm32f103-practices" class="project-link" aria-label="View STM32F103 Practices project on GitHub">View Project</a>
                         </div>
                     </div>
                 </div>
