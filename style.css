@@ -2235,7 +2235,7 @@ body.dark-mode .skill-card > i {
 }
 
 /* Single-colour dark marks are flipped so they read on navy; hue-rotate keeps accent colours close */
-body.dark-mode .skill-card > img:is([src*="bash-original"], [src*="ros.png"], [src*="langchain"], [src*="ardu_logo"], [src*="mavlink"], [src*="ST_logo"]) {
+body.dark-mode .skill-card > img:is([src*="/bash.svg"], [src*="ros.png"], [src*="langchain"], [src*="ardu_logo"], [src*="mavlink"], [src*="ST_logo"]) {
     filter: invert(1) hue-rotate(180deg);
 }
 
