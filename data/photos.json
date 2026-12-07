@@ -8,7 +8,11 @@
     "titleTr": "Taksi Durağındaki Bayrak",
     "descriptionEn": "A Turkish flag hangs on a window of a light-colored wooden taxi stand, surrounded by green plants and foliage.",
     "descriptionTr": "Açık renkli ahşap bir taksi durağının penceresine asılmış Türk bayrağı.",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Flag_on_a_Taxi_Stand.webp",
+    "preview": "/Images/Uploads/Photos/previews/Flag_on_a_Taxi_Stand.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1777600755708",
@@ -19,7 +23,11 @@
     "titleTr": "Ay Yıldızlı Trafik Işığı",
     "descriptionEn": "A red traffic light displaying the Turkish crescent and star symbol. The sign below reads \"“Ankara Metropolitan Municipa",
     "descriptionTr": "Kırmızı ışıkta  ay yıldız sembolünü gösteren bir trafik ışığı. Alt kısmında \"Ankara Büyükşehir Belediyesi\" yazıyor.",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Traffic_Light_with_the_Crescent_and_Star.webp",
+    "preview": "/Images/Uploads/Photos/previews/Traffic_Light_with_the_Crescent_and_Star.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1777600963381",
@@ -30,7 +38,11 @@
     "titleTr": "Minberdeki Bayrak",
     "descriptionEn": "A wooden mosque pulpit decorated with the Turkish flag. Located at the Sarıkadı Mosque in Hamamönü.",
     "descriptionTr": "Türk bayrağıyla süslenmiş ahşap bir cami minberi. Hamamönü'nde Sarıkadı Camii'nde.",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Minbar_with_Turkish_Flag.webp",
+    "preview": "/Images/Uploads/Photos/previews/Minbar_with_Turkish_Flag.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1777601295161",
@@ -41,7 +53,11 @@
     "titleTr": "Düşünceli Kedi",
     "descriptionEn": "A tabby cat I photographed in Dikmen Valley. Not only is it very beautiful, but it also struck a lovely pose.",
     "descriptionTr": "Dikmen Vadisi'nde fotoğraflamış olduğum tekir kedi. Hem kendisi çok güzel, hem de güzel poz vermişti.",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Thoughtful_Cat.webp",
+    "preview": "/Images/Uploads/Photos/previews/Thoughtful_Cat.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1777601714373",
@@ -52,7 +68,11 @@
     "titleTr": "Fotojenik Arkadaş",
     "descriptionEn": "The cat in Dikmen Valley. It’s wagging its tail, too :)",
     "descriptionTr": "Dikmen Vadisi'ndeki kedinin bir pozu. Kuyruğunu da sallıyor :)",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Photogenic_Friend.webp",
+    "preview": "/Images/Uploads/Photos/previews/Photogenic_Friend.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1777601855336",
@@ -63,7 +83,11 @@
     "titleTr": "Kamp Ateşi",
     "descriptionEn": "",
     "descriptionTr": "",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Campfire.webp",
+    "preview": "/Images/Uploads/Photos/previews/Campfire.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1777602152001",
@@ -74,7 +98,11 @@
     "titleTr": "Bina Girişinde Sokak Kedisi",
     "descriptionEn": "A stray cat is sitting on the cobblestones, looking straight at the camera.",
     "descriptionTr": "Sokak kedisi, arnavut kaldırımı üzerinde oturup doğrudan kameraya bakıyor.",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/A_Cat_at_the_Building_Entrance.webp",
+    "preview": "/Images/Uploads/Photos/previews/A_Cat_at_the_Building_Entrance.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1777602300604",
@@ -85,7 +113,11 @@
     "titleTr": "Turuncu Kedi",
     "descriptionEn": "A fluffy orange cat is resting on a stone ledge at night. Hamamönü.",
     "descriptionTr": "Tüylü turuncu kedi, gece taş bir kenarda dinleniyor. Hamamönü.",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Orange_Cat_in_the_Evening.webp",
+    "preview": "/Images/Uploads/Photos/previews/Orange_Cat_in_the_Evening.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1777623049399",
@@ -96,7 +128,11 @@
     "titleTr": "Kocatepe Camii'nden",
     "descriptionEn": "The mosque's large spherical chandelier is in the frame",
     "descriptionTr": "Camii'nin büyük küresel avizesi kadrajda.",
-    "year": 2025
+    "year": 2025,
+    "thumb": "/Images/Uploads/Photos/thumbs/Inside_the_Kocatepe_Mosque.webp",
+    "preview": "/Images/Uploads/Photos/previews/Inside_the_Kocatepe_Mosque.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1777623219697",
@@ -107,7 +143,11 @@
     "titleTr": "Marmara Denizi",
     "descriptionEn": "A beach in Yalova, a quiet morning.",
     "descriptionTr": "Yalova'da bir sahil, sakin bir sabah.",
-    "year": 2025
+    "year": 2025,
+    "thumb": "/Images/Uploads/Photos/thumbs/Sea_of_Marmara.webp",
+    "preview": "/Images/Uploads/Photos/previews/Sea_of_Marmara.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1777623795925",
@@ -118,7 +158,11 @@
     "titleTr": "Ulus",
     "descriptionEn": "Ulus City Market and Zincirli Mosque, early in the morning.",
     "descriptionTr": "Ulus Şehir Çarşısı ve Zincirli Camii, sabahın erken saatleri.",
-    "year": 2025
+    "year": 2025,
+    "thumb": "/Images/Uploads/Photos/thumbs/Ulus.webp",
+    "preview": "/Images/Uploads/Photos/previews/Ulus.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1777624331486",
@@ -129,7 +173,11 @@
     "titleTr": "Vol-İ",
     "descriptionEn": "A small, cute Wall-E made by the children in the workshop. It turned out really well.",
     "descriptionTr": "Atölyede çocuklar tarafından yapılmış küçük ve sevimli Vol-İ. Çok güzel bir çalışma olmuş.",
-    "year": 2024
+    "year": 2024,
+    "thumb": "/Images/Uploads/Photos/thumbs/Wall_E.webp",
+    "preview": "/Images/Uploads/Photos/previews/Wall_E.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1777633796898",
@@ -140,7 +188,11 @@
     "titleTr": "Konya Yolu",
     "descriptionEn": "The traffic on Konya Road in front of ANKAmall, along with the sky and clouds, adds a nice perspective.",
     "descriptionTr": "ANKAmall'in önünde Konya yolu trafiği, gökyüzü ve bulutlar iyi bir perspektif katıyor.",
-    "year": 2025
+    "year": 2025,
+    "thumb": "/Images/Uploads/Photos/thumbs/The_Konya_Road.webp",
+    "preview": "/Images/Uploads/Photos/previews/The_Konya_Road.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1779730729492",
@@ -151,7 +203,11 @@
     "titleTr": "Merdiven Kedisi",
     "descriptionEn": "Sitting on the windowsill of the university stairs, watching the world go by :)",
     "descriptionTr": "Üniversite merdivenlerinde penceer kenarına oturmuş, dışarıyı izliyor :)",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Stairs_Cat.webp",
+    "preview": "/Images/Uploads/Photos/previews/Stairs_Cat.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779730849855",
@@ -162,7 +218,11 @@
     "titleTr": "Bayrak",
     "descriptionEn": "the big beautiful flag fluttering in front of the shopping center.",
     "descriptionTr": "Alışveriş merkezinin önünde dalgalanan büyükgüzel bayrak",
-    "year": 2025
+    "year": 2025,
+    "thumb": "/Images/Uploads/Photos/thumbs/The_Flag.webp",
+    "preview": "/Images/Uploads/Photos/previews/The_Flag.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779730961614",
@@ -173,7 +233,11 @@
     "titleTr": "Kaput Kedisi",
     "descriptionEn": "He's so comfortable there 😸",
     "descriptionTr": "Nasıl da rahat yerinde 😸",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Bonnet_Cat.webp",
+    "preview": "/Images/Uploads/Photos/previews/Bonnet_Cat.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1779731081622",
@@ -184,7 +248,11 @@
     "titleTr": "Bursa",
     "descriptionEn": "The city and the small mosque nestled within it.",
     "descriptionTr": "Şehir ve sarmaladığı küçük camii",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Bursa.webp",
+    "preview": "/Images/Uploads/Photos/previews/Bursa.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779731214575",
@@ -195,7 +263,11 @@
     "titleTr": "Çeşme Kedisi",
     "descriptionEn": "Why is he standing there :)",
     "descriptionTr": "Orada napıyor acaba?",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Fountain_Cat.webp",
+    "preview": "/Images/Uploads/Photos/previews/Fountain_Cat.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779731301355",
@@ -206,7 +278,11 @@
     "titleTr": "Trafik ve Camii",
     "descriptionEn": "Melike Hatun Mosque, seen through the bus window.",
     "descriptionTr": "Melike Hatun Camii, otobüs camından.",
-    "year": 2025
+    "year": 2025,
+    "thumb": "/Images/Uploads/Photos/thumbs/Traffic_and_the_Mosque.webp",
+    "preview": "/Images/Uploads/Photos/previews/Traffic_and_the_Mosque.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779731476381",
@@ -217,7 +293,11 @@
     "titleTr": "Kalorifer Kedisi",
     "descriptionEn": "It's trying to warm up in the library - so cute 🐱",
     "descriptionTr": "Kütüphanede ısınmaya çalışıyor, çok tatlı 🐱",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Radiator_Cat.webp",
+    "preview": "/Images/Uploads/Photos/previews/Radiator_Cat.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1779731544255",
@@ -228,7 +308,11 @@
     "titleTr": "Trafik Lambası",
     "descriptionEn": "A landscape photo taken in front of Ankara Castle",
     "descriptionTr": "Ankara Kalesi önünde bir manzara fotoğrafı",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Traffic_Light.webp",
+    "preview": "/Images/Uploads/Photos/previews/Traffic_Light.webp",
+    "thumbWidth": 719,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779731637158",
@@ -239,7 +323,11 @@
     "titleTr": "Bentderesi",
     "descriptionEn": "Minibus stops... Behind Hacıbayram Mosque.",
     "descriptionTr": "Dolmuş durakları... Hacıbayram Camii'nin arkası.",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Bentderesi.webp",
+    "preview": "/Images/Uploads/Photos/previews/Bentderesi.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1779732079078",
@@ -250,7 +338,11 @@
     "titleTr": "Limanın Sessiz Kaptanı",
     "descriptionEn": "The lovely thing that came into the frame as we were packing up our USV after the competition... And in the background, the TCG Anadolu ⚓",
     "descriptionTr": "Yarışma sonrası İDA'mızı toplarken kadraja giren tatlı şey... Arkada ise TCG Anadolu ⚓",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/The_Silent_Captain_of_the_Harbor.webp",
+    "preview": "/Images/Uploads/Photos/previews/The_Silent_Captain_of_the_Harbor.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779732210266",
@@ -261,7 +353,11 @@
     "titleTr": "Boğaz",
     "descriptionEn": "The first rays of the sun from the ferry...",
     "descriptionTr": "Vapurdan güneşin ilk ışıkları...",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/The_Bosphorus.webp",
+    "preview": "/Images/Uploads/Photos/previews/The_Bosphorus.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779732254810",
@@ -272,7 +368,11 @@
     "titleTr": "Uykucu Kedi",
     "descriptionEn": "The tiny sleepy kitten, Bursa",
     "descriptionTr": "Uykulu minik kedi yavrusu, Bursa",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Sleepy_Cat.webp",
+    "preview": "/Images/Uploads/Photos/previews/Sleepy_Cat.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1779738506241",
@@ -283,7 +383,11 @@
     "titleTr": "Araçtaki Bayrak",
     "descriptionEn": "One of the other vehicles developed by the team and the Turkish flag on it",
     "descriptionTr": "AYBÜ Hezarfen'in geliştirdiği araçlardan biri ve üzerindeki Türk bayrağı",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/The_Flag_on_the_Car.webp",
+    "preview": "/Images/Uploads/Photos/previews/The_Flag_on_the_Car.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779738592678",
@@ -294,7 +398,11 @@
     "titleTr": "Bekleyen",
     "descriptionEn": "The little cat that stands in the same spot every day, next to the bus stop",
     "descriptionTr": "Her gün aynı yerde, otobüs durağının yanında dikilen kedicik",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/The_Waiting_Cat.webp",
+    "preview": "/Images/Uploads/Photos/previews/The_Waiting_Cat.webp",
+    "thumbWidth": 719,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779739027912",
@@ -305,7 +413,11 @@
     "titleTr": "Süleymaniye'nin Kedisi",
     "descriptionEn": "The calico in the garden of the Süleymaniye Mosque 😸",
     "descriptionTr": "Süleymaniye Camii bahçesindeki calico 😸",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/The_Cat_of_Suleymaniye.webp",
+    "preview": "/Images/Uploads/Photos/previews/The_Cat_of_Suleymaniye.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1779739342566",
@@ -316,7 +428,11 @@
     "titleTr": "Ankara Manzarası",
     "descriptionEn": "A view of Ankara from the garden of Hacı Bayram Mosque and Palestinian banners...",
     "descriptionTr": "Hacı Bayram Cami bahçesinden Ankara manzarası ve Filistin pankartları...",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/The_View_of_Ankara.webp",
+    "preview": "/Images/Uploads/Photos/previews/The_View_of_Ankara.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1779739400855",
@@ -327,7 +443,11 @@
     "titleTr": "Beklenmeyen",
     "descriptionEn": "It feels like something is about to happen 🤔",
     "descriptionTr": "Sanki bir şey olmak üzere 🤔",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Unexpected.webp",
+    "preview": "/Images/Uploads/Photos/previews/Unexpected.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779739608176",
@@ -338,7 +458,11 @@
     "titleTr": "Türbedeki Bayrak",
     "descriptionEn": "In Suleymaniye, Istanbul...",
     "descriptionTr": "Süleymaniye, İstanbul...",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/The_Flag_at_the_Tomb.webp",
+    "preview": "/Images/Uploads/Photos/previews/The_Flag_at_the_Tomb.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779740072334",
@@ -349,7 +473,11 @@
     "titleTr": "Gün Batımına Doğru",
     "descriptionEn": "Late afternoon at the Başkent Millet Bahçesi.",
     "descriptionTr": "Başkent Millet Bahçesi’nde akşamüstü.",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Toward_Sunset.webp",
+    "preview": "/Images/Uploads/Photos/previews/Toward_Sunset.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1779740199737",
@@ -360,7 +488,11 @@
     "titleTr": "Köşedeki Kedi",
     "descriptionEn": "Doesn't he pose really well?",
     "descriptionTr": "Çok iyi poz vermiyor mu?",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Cat_outside_the_Mall.webp",
+    "preview": "/Images/Uploads/Photos/previews/Cat_outside_the_Mall.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779740263657",
@@ -371,7 +503,11 @@
     "titleTr": "Eyüp Sultan'daki Bayrak",
     "descriptionEn": "",
     "descriptionTr": "",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Flag_in_the_Eyup_Sultan.webp",
+    "preview": "/Images/Uploads/Photos/previews/Flag_in_the_Eyup_Sultan.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   },
   {
     "id": "photo-1779740335985",
@@ -382,7 +518,11 @@
     "titleTr": "Martı",
     "descriptionEn": "",
     "descriptionTr": "",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Seagull.webp",
+    "preview": "/Images/Uploads/Photos/previews/Seagull.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779740415604",
@@ -393,7 +533,11 @@
     "titleTr": "Mükemmel  Kıvrılmış Kedi",
     "descriptionEn": "",
     "descriptionTr": "",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Purrfectly_Tucked_Cat.webp",
+    "preview": "/Images/Uploads/Photos/previews/Purrfectly_Tucked_Cat.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1779740456019",
@@ -404,7 +548,11 @@
     "titleTr": "Konaktaki Bayrak",
     "descriptionEn": "",
     "descriptionTr": "",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/The_Flag_at_the_House.webp",
+    "preview": "/Images/Uploads/Photos/previews/The_Flag_at_the_House.webp",
+    "thumbWidth": 720,
+    "thumbHeight": 960
   },
   {
     "id": "photo-1780944642876",
@@ -415,6 +563,10 @@
     "titleTr": "Kedi ve Bina",
     "descriptionEn": "",
     "descriptionTr": "",
-    "year": 2026
+    "year": 2026,
+    "thumb": "/Images/Uploads/Photos/thumbs/Cat_and_The_Building.webp",
+    "preview": "/Images/Uploads/Photos/previews/Cat_and_The_Building.webp",
+    "thumbWidth": 960,
+    "thumbHeight": 720
   }
 ]

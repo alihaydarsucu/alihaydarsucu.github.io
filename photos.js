@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <button class="lb-close" type="button" aria-label="${ui.close}"><i class="fas fa-xmark" aria-hidden="true"></i></button>
       <button class="lb-prev" type="button" aria-label="${ui.previous}"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
       <div class="lb-content">
-        <img class="lb-image" alt="" />
+        <img class="lb-image" alt="" decoding="async" />
         <div class="lb-caption"></div>
       </div>
       <button class="lb-next" type="button" aria-label="${ui.next}"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
@@ -271,8 +271,11 @@ document.addEventListener('DOMContentLoaded', () => {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'photo-item';
+      const dims = photo.thumbWidth && photo.thumbHeight
+        ? ` width="${photo.thumbWidth}" height="${photo.thumbHeight}"`
+        : '';
       button.innerHTML = `
-        <img src="${escapeHtml(photo.filename)}" alt="${escapeHtml(getTitle(photo))}" loading="lazy">
+        <img src="${escapeHtml(photo.thumb || photo.filename)}" alt="${escapeHtml(getTitle(photo))}" loading="lazy" decoding="async"${dims}>
       `;
       button.addEventListener('click', () => openLightbox(globalIndex));
       grid.appendChild(button);
@@ -366,7 +369,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!photo) return;
     const title = getTitle(photo);
     const description = getDescription(photo);
-    lbImage.src = photo.original || photo.filename;
+    lbImage.src = photo.preview || photo.original || photo.filename;
     lbImage.alt = title;
     lbCaption.innerHTML = description
       ? `<div class="lb-title">${escapeHtml(title)}</div><div class="lb-description">${escapeHtml(description)}</div>`
