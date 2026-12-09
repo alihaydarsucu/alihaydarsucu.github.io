@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://alihaydarsucu.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alihaydarsucu.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://alihaydarsucu.github.io/tr"/>
+  </url>
+  <url>
+    <loc>https://alihaydarsucu.github.io/tr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alihaydarsucu.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://alihaydarsucu.github.io/tr"/>
+  </url>
+  <url>
+    <loc>https://alihaydarsucu.github.io/skills</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alihaydarsucu.github.io/skills"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://alihaydarsucu.github.io/yetenekler"/>
+  </url>
+  <url>
+    <loc>https://alihaydarsucu.github.io/yetenekler</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alihaydarsucu.github.io/skills"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://alihaydarsucu.github.io/yetenekler"/>
+  </url>
+  <url>
+    <loc>https://alihaydarsucu.github.io/projects</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alihaydarsucu.github.io/projects"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://alihaydarsucu.github.io/projeler"/>
+  </url>
+  <url>
+    <loc>https://alihaydarsucu.github.io/projeler</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alihaydarsucu.github.io/projects"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://alihaydarsucu.github.io/projeler"/>
+  </url>
+  <url>
+    <loc>https://alihaydarsucu.github.io/experience</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alihaydarsucu.github.io/experience"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://alihaydarsucu.github.io/deneyim"/>
+  </url>
+  <url>
+    <loc>https://alihaydarsucu.github.io/deneyim</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alihaydarsucu.github.io/experience"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://alihaydarsucu.github.io/deneyim"/>
+  </url>
+  <url>
+    <loc>https://alihaydarsucu.github.io/photos</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alihaydarsucu.github.io/photos"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://alihaydarsucu.github.io/fotograflar"/>
+  </url>
+  <url>
+    <loc>https://alihaydarsucu.github.io/fotograflar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alihaydarsucu.github.io/photos"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://alihaydarsucu.github.io/fotograflar"/>
+  </url>
+</urlset>
