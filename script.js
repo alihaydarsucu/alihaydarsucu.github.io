@@ -570,7 +570,7 @@ document.addEventListener('DOMContentLoaded', function() {
         // Özel projeler - hard coded kategoriler
         const specialProjects = {
             'pusula-gcs': 'systems',
-            'burai-tech': 'systems',
+            'burai-tech-ayaz': 'systems',
             't3gemstone-bumin-ika': 'systems',
             'githubpuller': 'tools',
             'sucu': 'tools',
