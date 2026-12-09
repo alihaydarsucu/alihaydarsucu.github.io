@@ -297,7 +297,12 @@ nav {
 .logo-img {
     width: calc(var(--p) * 5);
     height: calc(var(--p) * 5);
-    cursor: pointer;
+    display: block;
+}
+
+/* stays visible when the compact layouts hide the text link */
+.logo a.logo-mark {
+    display: flex;
 }
 
 .logo a {
