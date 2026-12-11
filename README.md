@@ -33,22 +33,20 @@ The mark is a **lambda** with an orange pulse: a navy (or light) Λ over a heart
 
 ## Features
 
-- **Bilingual Website**: All content and navigation available in English and Turkish, with instant language switching and clean URLs for both languages.
-- **Responsive Design**: Mobile-first, grid-based layouts, hamburger navigation, and adaptive breakpoints (1200px, 1035px, 768px, 470px, 370px).
+- **Bilingual Website**: Every page exists in English and Turkish (`index`/`tr`, `skills`/`yetenekler`, `projects`/`projeler`, `experience`/`deneyim`, `photos`/`fotograflar`), with a language switch in the header.
+- **Responsive Design**: Grid-based layouts, hamburger navigation on small screens, and breakpoints at roughly 1180px, 920px, 720px and 420px.
 - **Dark/Light Mode**: Automatic system detection and manual toggle, with persistent user preference.
 - **Modern UI/UX**: Accessible, semantic HTML, ARIA labels, and visually appealing design.
 - **Automated CV Generation**: LaTeX-based, ATS-optimized, Oxford-style CV, auto-built and versioned via GitHub Actions.
 - **Photos Gallery**: Interactive photo gallery with search, category filtering, pagination (10 items/page), lightbox viewer with keyboard navigation, and bilingual support.
-- **Clean URL Routing**: Photos accessible via `/photos` (EN) and `/fotograflar` (TR), with .htaccess rewrite support.
+- **Clean URLs**: GitHub Pages serves `projects.html` at `/projects` on its own, so links use extensionless paths. Old `/hakkimda` links forward to `/tr` through `hakkimda.html`.
 - **Social & SEO**: Open Graph, Twitter Card, and SEO meta tags; social links including Chess.com, LinkedIn, GitHub.
-
----
 
 ---
 
 ## Photos Gallery
 
-- **Photo Storage**: Photos stored in `/Images/Projects/` and referenced via `/data/photos.json`.
+- **Photo Storage**: Photos live in `/Images/Uploads/Photos/` (with thumbnails in `thumbs/`) and are listed in `/data/photos.json`.
 - **Data Structure**: JSON file contains bilingual metadata (titles, descriptions) with category tags and filenames.
 - **Features**:
   - **Search**: Real-time search by title, description, or category tag
@@ -65,7 +63,7 @@ The mark is a **lambda** with an orange pulse: a navy (or light) Λ over a heart
 ## CV Generation
 
 - **LaTeX Engine**: CV is written in LaTeX (`cv/cv.tex`) and built with LuaLaTeX.
-- **Automation**: GitHub Actions workflow auto-builds and versions the CV on every commit to `cv/`.
+- **Automation**: A GitHub Actions workflow rebuilds the CV whenever `cv/` changes on the `v3` branch, saves it as `Assets/AliHaydarSucu_CV_DD_MM_YYYY.pdf`, and updates the download link in `index.html` and `tr.html`.
 - **ATS-Optimized**: Layout and content are designed for applicant tracking systems.
 - **Downloadable**: Latest CV is always available for download on the site.
 
@@ -85,8 +83,8 @@ The mark is a **lambda** with an orange pulse: a navy (or light) Λ over a heart
 
 **Frontend:** HTML5, CSS3 (Flexbox/Grid), JavaScript (ES6+), Font Awesome 6<br>
 **Automation:** GitHub Actions (CV workflow)<br>
-**Other:** LaTeX (LuaLaTeX), .htaccess for clean URLs<br>
-**No backend:** All dynamic content is client-side or via GitHub Actions
+**Other:** LaTeX (LuaLaTeX)<br>
+**Hosting:** Static site on GitHub Pages, deployed from the `v3` branch. There is no server in production; the only backend is the optional local admin server below.
 
 ```text
 .
@@ -96,16 +94,23 @@ The mark is a **lambda** with an orange pulse: a navy (or light) Λ over a heart
 ├── cv/                        # CV source files (LaTeX)
 ├── data/                      # Gallery data
 │   └── photos.json            # Photo metadata (bilingual)
-├── Images/                    # Icons, screenshots, projects, etc.
-├── pages/                     # Language-specific pages
-│   ├── en/                    # English pages
-│   └── tr/                    # Turkish pages
-├── *.html                     # Root pages (index, 404, etc.)
+├── Images/                    # Icons, profile, project images, uploaded photos
+├── Screenshots/               # README screenshots
+├── index.html, tr.html        # Home (EN / TR)
+├── skills.html, yetenekler.html
+├── projects.html, projeler.html
+├── experience.html, deneyim.html
+├── photos.html, fotograflar.html
+├── hakkimda.html              # Redirects old /hakkimda links to /tr
+├── 404.html                   # Not-found page
+├── admin.html, yonetim.html   # Local admin panel (EN / TR), not usable on Pages
 ├── style.css                  # Main stylesheet
-├── script.js                  # Main JavaScript (UI, navigation, language, etc.)
-├── photos.js                  # Photos gallery JavaScript (search, filter, pagination, lightbox)
-├── .htaccess                  # URL rewriting for clean routes
-└── admin-server.js            # Local admin API server
+├── script.js                  # Main JavaScript (UI, navigation, theme)
+├── photos.js                  # Photos gallery (search, filter, pagination, lightbox)
+├── admin-panel.js             # Admin panel front end
+├── admin-server.js            # Local admin API server (Express)
+├── PRODUCT.md, DESIGN.md      # Audience and design notes
+└── sitemap.xml, robots.txt
 ```
 </details>
 
@@ -139,7 +144,7 @@ The mark is a **lambda** with an orange pulse: a navy (or light) Λ over a heart
 ## Responsive Design
 
 - **Grid Layouts**: Home and content pages use adaptive grid layouts (3-col, 2-col, 1-col) based on breakpoints.
-- **Hamburger Menu**: Navigation switches to mobile menu below 1035px, with logo left and hamburger right.
+- **Hamburger Menu**: Navigation switches to a mobile menu below 920px, with the logo on the left and the menu button on the right.
 - **Mobile Optimizations**: Touch targets, font scaling, and single-column layouts for small screens.
 
 ---
@@ -159,7 +164,22 @@ The mark is a **lambda** with an orange pulse: a navy (or light) Λ over a heart
    ```bash
    git clone https://github.com/alihaydarsucu/alihaydarsucu.github.io.git
    ```
-2. Open `index.html` in your browser
+2. Serve the folder with any static server so that root-relative paths work, for example:
+   ```bash
+   python3 -m http.server 8000
+   ```
+   Then open `http://localhost:8000`. Extensionless URLs such as `/projects` only work on GitHub Pages; locally use `/projects.html`.
+
+### Local Admin Panel
+
+The admin panel adds, edits and removes gallery photos by writing to `data/photos.json` and `Images/Uploads/Photos/`. It runs only on your machine and only listens on `127.0.0.1`.
+
+```bash
+npm install
+npm run admin
+```
+
+Open `http://localhost:8787/admin` (or `/yonetim` for Turkish), then commit and push the changed files.
 
 ### Building the CV Locally
 
