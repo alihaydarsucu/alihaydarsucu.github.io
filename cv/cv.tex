@@ -1,7 +1,6 @@
-\def\allcvflag{}
-\documentclass[10pt,letterpaper]{article}
+\documentclass[10pt,a4paper]{article}
 
-\usepackage[margin=0.52in]{geometry}
+\usepackage[margin=0.5in]{geometry}
 \usepackage{fontspec}
 \setmainfont{Carlito}
 \setsansfont{Carlito}
@@ -13,36 +12,34 @@
 \usepackage{microtype}
 \usepackage{needspace}
 
-\newif\ifrocketexperience
-\rocketexperiencetrue
-\ifdefined\norocket\rocketexperiencefalse\fi
-\newif\ifmiddlemimce
-\middlemimcefalse
-\ifdefined\middlemimceflag\middlemimcetrue\fi
-\newif\ifallcv
-\allcvfalse
-\ifdefined\allcvflag\allcvtrue\fi
-
 \definecolor{navy}{HTML}{0B315B}
-\hypersetup{colorlinks=true,urlcolor=navy,linkcolor=navy}
+\hypersetup{
+  colorlinks=true,urlcolor=navy,linkcolor=navy,
+  pdftitle={Ali Haydar Sucu - CV},
+  pdfauthor={Ali Haydar Sucu},
+  pdfsubject={Embedded Linux, Robotics and Edge AI Software - Computer Engineering Student CV},
+  pdfkeywords={Embedded Linux, ROS 2, Edge AI, C++, Python, STM32, Jetson, Nav2, llama.cpp, RAG}
+}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \renewcommand{\familydefault}{\sfdefault}
 \setlist[itemize]{leftmargin=1.25em,itemsep=1pt,topsep=2pt,parsep=0pt}
-\ifallcv\addtolength{\textheight}{0.42in}\fi
 \titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}[\vspace{2pt}\titlerule]
-\titlespacing*{\section}{0pt}{9pt}{5pt}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
 
+% {title}{right}{subtitle}{right-italic}
 \newcommand{\entry}[4]{%
   \begin{tabularx}{\textwidth}{@{}Xr@{}}
     \textbf{#1} & \textcolor{navy}{#2}\\
     \textit{#3} & \textit{#4}
   \end{tabularx}\vspace{1pt}}
+\newcommand{\links}[1]{{\small #1}\par}
 
 \begin{document}
 
 \begin{center}
-  {\LARGE\bfseries Ali Haydar Sucu}\\[3pt]
+  {\LARGE\bfseries Ali Haydar Sucu}\\[2pt]
+  {\color{navy}Embedded Linux \& Edge AI Software $\mid$ Computer Engineering Student}\\[3pt]
   \small
   \href{mailto:alihaydarsucu@gmail.com}{alihaydarsucu@gmail.com} $\mid$
   \href{https://linkedin.com/in/ali-haydar-sucu}{linkedin.com/in/ali-haydar-sucu}\\
@@ -50,198 +47,149 @@
   \href{https://alihaydarsucu.github.io/}{alihaydarsucu.github.io} $\mid$ Ankara, Türkiye
 \end{center}
 
-\Needspace{5\baselineskip}
+\section{Summary}
+Computer engineering student building software that runs on real hardware: ROS~2 robots, embedded Linux boards and microcontrollers.
+Shipped a ROS~2 mapping stack that became T3 Gemstone's official \texttt{ugv-ros} repository, a document-grounded AI assistant running offline on a public campus kiosk, and a Teknofest USV that placed 10th of 284 teams.
+Looking for embedded Linux, robotics or edge AI internships and junior roles.
+
 \section{Education}
-\entry{Ankara Yıldırım Beyazıt University}{Ankara, Türkiye}
-      {B.Sc. in Computer Engineering}{Sep 2023 - Jun 2028 (Expected)}
-\begin{itemize}
-  \item Current GPA: 3.12/4.00
-  \ifdefined\norocket
-    \item Activities: AYBU Hezarfen Student Club \& AYBU Turkish World Youth Club
-  \else
-    \item Activities: AYBU Hezarfen Student Club \& AYBU Turkish World Youth Club
-  \fi
-\end{itemize}
+\entry{Ankara Yıldırım Beyazıt University (AYBÜ)}{Ankara, Türkiye}
+      {B.Sc. in Computer Engineering $\mid$ GPA 3.12/4.00}{Sep 2023 - Jun 2028 (Expected)}
+\links{Activities: AYBÜ Hezarfen Student Club, AYBÜ Turkish World Youth Club}
 
 \Needspace{7\baselineskip}
 \section{Professional Experience}
 \entry{T3 Gemstone (Baykar $\bullet$ T3 Foundation)}{Istanbul, Türkiye}
       {Embedded Software Intern}{Jul - Aug 2026}
+\links{\href{https://github.com/t3gemstone/ugv-ros}{github.com/t3gemstone/ugv-ros} $\mid$ \href{https://github.com/alihaydarsucu/t3gemstone-bumin-ika}{github.com/alihaydarsucu/t3gemstone-bumin-ika} $\mid$ \href{https://www.youtube.com/watch?v=E8j7hgy3T6c}{Demo video}}
 \begin{itemize}
-  \item Developed and integrated ROS 2 Humble software for the mapping UGV on the T3 Gemstone O1 board, including LiDAR, RF2O odometry, SLAM Toolbox, IMU, motor encoder, GPIO and PWM-based motor-control components.
-  \item Built and tested an autonomous indoor room-mapping pipeline in Gazebo/RViz and Docker, adapting frontier-driven exploration to the existing navigation stack for later real-hardware deployment.
-  \item Participated in pre-packaging QA of nearly 500 Gemstone O1 boards in a five-person team; used TTL, multimeter, oscilloscope and continuity testing to isolate USB, connector and board-level faults.
+  \item Developed and integrated ROS~2 Humble software for a mapping UGV on the T3 Gemstone O1 board: LiDAR, RF2O odometry, SLAM Toolbox, IMU, motor encoders and GPIO/PWM motor control.
+  \item Built a frontier-based exploration stack that ranks candidate goals by utility, tracks frontier state across cycles and drives Nav2; the internship project was later adopted as the official \texttt{t3gemstone/ugv-ros} repository.
+  \item Kept one launch and deployment workflow across Dockerised Gazebo/RViz simulation and O1 hardware, with a browser-based GCS for live monitoring and teleoperation.
+  \item In a five-person team, ran pre-packaging QA on nearly 500 Gemstone O1 boards; isolated USB, connector and board-level faults with TTL serial, multimeter and continuity tests.
 \end{itemize}
 \vspace{2pt}
 
+\Needspace{7\baselineskip}
 \entry{AYBÜ ÖĞMER}{Ankara, Türkiye}
-      {AI Developer | Part-time Student}{May 2025 - Jun 2026}
+      {Project Lead \& AI Developer (Part-time Student) $\mid$ Ayaz Assistant}{May 2025 - Jun 2026}
+\links{\href{https://github.com/alihaydarsucu/burai-tech-ayaz}{github.com/alihaydarsucu/burai-tech-ayaz} (open-source first prototype; production version is closed source)}
 \begin{itemize}
-  \item Led development of the BuraiTech - Ayaz Project, an intelligent document-interactive AI agent using the Llama 4 LLM and a web interface deployed for university-wide access.
-  \item Assigned development tasks, conducted prompt engineering and designed a modular architecture; optimized inference with caching strategies and embedding reuse.
-  \item Designed the system architecture for real-time audio streaming and document embedding, enabling retrieval-grounded question answering, summarization and paraphrasing.
-  \item Deployed the assistant on a public-facing kiosk at AYBÜ ÖĞMER's Milli İrade Campus location, where students can query programs and services through a student-facing chat interface.
-\end{itemize}
-\vspace{2pt}
-
-\ifallcv
-  \Needspace{7\baselineskip}
-  \entry{Ankara Yıldırım Beyazıt University}{Ankara, Türkiye}
-        {Bootcamp Tutor \& Student Mentor}{Aug 2024 - May 2025}
-  \begin{itemize}
-    \item Led a summer bootcamp introducing university students to front-end web development with HTML and CSS, supporting participants as they built functional websites.
-    \item Provided technical support and mentorship to engineering freshmen through the ``Meet Your Student Tech Staff'' program.
-    \item Represented the university at international conferences and supported the Learning and Teaching Center's technology-focused activities.
-  \end{itemize}
-  \vspace{2pt}
-\fi
-
-\Needspace{7\baselineskip}
-\section{Engineering Projects}
-\entry{Autonomous Unmanned Ground Vehicle}{Ankara, Türkiye}
-      {Terranova UGV - Embedded Software Developer}{Feb - Jul 2026}
-\begin{itemize}
-  \item Created two custom Gazebo simulation worlds, establishing repeatable environments for autonomous rover testing.
-  \item Developed a browser-based ground-control station with live vehicle markers, sensor cards and telemetry/control interfaces; tested the integration with a standard Gazebo rover.
-  \item Implemented ROS 2 nodes for IMU, LiDAR, ultrasonic and GPS sensors, and contributed to the system architecture, technical reports and integration planning for the six-wheel rocker-bogie, skid-steering platform.
-\end{itemize}
-
-\entry{Autonomous Unmanned Sea Vehicle}{Ankara, Türkiye}
-      {Göksu USV - PUSULA Team, Embedded Software Developer}{Oct 2024 - Aug 2025}
-\begin{itemize}
-  \item Developed autonomous navigation and control software on NVIDIA Jetson using Python and ROS 2, integrating LiDAR, ZED 2 stereo camera, Pixhawk and GPS data streams.
-  \item Engineered systemd services and real-time node integration; collaborated with the electronics team on hardware/software co-design, field testing and sensor communication debugging.
-  \item Reached the finals and placed 10th among 284 teams in Teknofest's Mavi Vatan competition with the PUSULA USV team.
-\end{itemize}
-\vspace{2pt}
-
-\ifrocketexperience
-  \Needspace{7\baselineskip}
-  \entry{Rocket Avionics and Embedded Systems}{Ankara, Türkiye}
-        {Gökçen Rocket Project - AYBÜ HEZARFEN Club, Avionics Team Member}{Sep 2023 - Jun 2024}
-  \begin{itemize}
-    \item Researched and evaluated suitable sensors for the rocket avionics system.
-    \item Contributed to flight-control board development and assisted with sensor and component integration.
-    \item Performed initial avionics-system testing with the team and documented the system for Teknofest.
-  \end{itemize}
-\fi
-
-\ifmiddlemimce
-  \Needspace{7\baselineskip}
-  \section{Volunteering}
-  \entry{MİMCE Mühendisler Derneği}{Ankara, Türkiye}
-        {Secretary \& Member, University Council}{Sep 2025 - Present}
-  \begin{itemize}
-    \item Led Secretariat operations, managing formal communication with academic units and university council representatives.
-    \item Planned and coordinated engineering-focused events and student development activities with the council team.
-    \item Established structured record-keeping and follow-up processes to preserve continuity across council decisions.
-    \item \href{https://mimce.org/}{mimce.org}
-  \end{itemize}
-\fi
-
-\Needspace{15\baselineskip}
-\section{Selected Software Projects}
-\Needspace{9\baselineskip}
-\entry{Autonomous Room Mapping with a Mobile Robot}{2026}
-      {Mapping UGV - T3 Gemstone Internship Project $\mid$ ROS 2, Nav2, Gazebo, Python/C++}{}
-\small\href{https://github.com/alihaydarsucu/t3gemstone-bumin-ika}{GitHub: github.com/alihaydarsucu/t3gemstone-bumin-ika} $\mid$ Later became \href{https://github.com/t3gemstone/ugv-ros}{t3gemstone/ugv-ros}
-\begin{itemize}
-  \item Built a modular autonomous exploration stack that detects frontier regions, ranks candidate goals by utility and tracks frontier state across exploration cycles.
-  \item Integrated the exploration loop with Nav2 planning, SLAM Toolbox and a browser-based GCS for live monitoring and teleoperation.
-  \item Maintained a shared launch and deployment workflow across Dockerised Gazebo simulation and T3 Gemstone O1 hardware, enabling simulation-to-hardware validation.
-\end{itemize}
-\vspace{2pt}
-
-\Needspace{7\baselineskip}
-\entry{Local Retrieval-Augmented AI Assistant}{2026}
-      {Burai - document AI, FAISS, local LLM inference, Python}{}
-\small\href{https://github.com/alihaydarsucu/burai-tech-ayaz}{GitHub: github.com/alihaydarsucu/burai-tech-ayaz}
-\begin{itemize}
-  \item Developed a privacy-oriented assistant for institutional documents with PDF, DOCX and TXT processing, FAISS-based retrieval and local Ollama inference.
-  \item Implemented retrieval-grounded question answering, summarization and paraphrasing through a modular pipeline designed for local deployment.
-\end{itemize}
-\vspace{2pt}
-
-\Needspace{8\baselineskip}
-\entry{STM32F103RB Embedded Systems Practice}{2024 - 2025}
-      {STM32CubeIDE, C, HAL, ARM Cortex-M3, FreeRTOS}{}
-\small\href{https://github.com/alihaydarsucu/stm32f103-practices}{GitHub: github.com/alihaydarsucu/stm32f103-practices}
-\begin{itemize}
-  \item Implemented and tested firmware on the NUCLEO-F103RB covering GPIO, UART, PWM, ADC, EXTI, I2C and FreeRTOS using STM32 HAL.
-  \item Practiced peripheral configuration, timer-based control, interrupt-driven firmware and RTOS task design through independently testable examples.
-  \item Used STM32CubeIDE and ST-LINK-based debugging to build, flash and validate embedded applications on the ARM Cortex-M3 platform.
+  \item Led the Ayaz project: split tasks across the team, owned prompt engineering and designed a modular architecture.
+  \item Built a fully local RAG pipeline (PDF/DOCX/TXT ingestion, FAISS retrieval, Ollama inference with Llama models) so institutional documents never leave the campus network.
+  \item Designed real-time audio streaming (Socket.IO) and document embedding; reduced inference cost with caching and embedding reuse.
+  \item Deployed the assistant on a public kiosk at the Milli İrade Campus with an admin panel for sources, answer rules and query history.
 \end{itemize}
 \vspace{2pt}
 
 \Needspace{6\baselineskip}
-\entry{Personal Portfolio and Automated CV System}{2024 - Present}
-      {LaTeX, GitHub Actions, HTML/CSS, CI/CD}{}
-\small\href{https://github.com/alihaydarsucu/alihaydarsucu.github.io}{GitHub: github.com/alihaydarsucu/alihaydarsucu.github.io}
+\entry{Ankara Yıldırım Beyazıt University}{Ankara, Türkiye}
+      {Bootcamp Tutor \& Student Mentor}{Aug 2024 - May 2025}
 \begin{itemize}
-  \item Built a portfolio with automated CV generation and GitHub project synchronization workflows, demonstrating reproducible document builds and deployment automation.
+  \item Led a summer bootcamp introducing university students to front-end web development with HTML and CSS, supporting participants as they built functional websites.
+  \item Provided technical support and mentorship to engineering freshmen through the ``Meet Your Student Tech Staff'' program.
+  \item Co-authored and presented six conference talks on the bootcamp model (see Presentations).
 \end{itemize}
 
-\ifallcv
-  \Needspace{8\baselineskip}
-  \entry{Cross-Platform Focus Session Tracker}{2025 - 2026}
-        {FocusPath - C++, Qt, X11/Wayland, Windows, macOS}{}
-  \small\href{https://focuspath.me/}{Website: focuspath.me} $\mid$ \href{https://github.com/alihaydarsucu/FocusPath}{GitHub: github.com/alihaydarsucu/FocusPath}
-  \begin{itemize}
-    \item Built a Qt desktop app for focus sessions that tracks the focused window on Linux (X11 and Wayland), Windows and macOS, comparing allowed versus actual app usage.
-    \item Generated session reports with focus rate, distraction timeline and per-app time; shipped AppImage, Windows installer and macOS builds through CI.
-  \end{itemize}
-  \vspace{2pt}
+\Needspace{7\baselineskip}
+\section{Projects}
+\entry{Göksu USV - PUSULA Team (Teknofest Mavi Vatan)}{Oct 2024 - Aug 2025}
+      {Embedded Software Developer $\mid$ ROS 2, Python, NVIDIA Jetson}{Finalist, 10th of 284}
+\begin{itemize}
+  \item Developed autonomous navigation and control software on NVIDIA Jetson, integrating LiDAR, ZED~2 stereo camera, Pixhawk and GPS data streams.
+  \item Set up systemd services for node start-up and recovery; collaborated with the electronics team on hardware/software co-design, field testing and sensor communication debugging.
+\end{itemize}
+\vspace{2pt}
 
-  \Needspace{7\baselineskip}
-  \entry{Batch GitHub Repository Puller}{2025}
-        {GitHubPuller - Python, GTK4, libadwaita, Linux}{}
-  \small\href{https://github.com/alihaydarsucu/GitHubPuller}{GitHub: github.com/alihaydarsucu/GitHubPuller}
-  \begin{itemize}
-    \item Developed a native Linux desktop utility for batch-cloning and updating multiple GitHub repositories from one interface.
-    \item Built the desktop UI with GTK4 and libadwaita, focusing on clear repository selection and repeatable update workflows.
-  \end{itemize}
-\fi
+\Needspace{6\baselineskip}
+\entry{Cortex-A53 LLM Roofline (Research, in progress)}{2026 - Present}
+      {llama.cpp, GGUF, Python, C, STM32 + INA219}{}
+\links{\href{https://github.com/alihaydarsucu/cortex-a53-llm-roofline}{github.com/alihaydarsucu/cortex-a53-llm-roofline}}
+\begin{itemize}
+  \item Asking whether quantised LLM decode on in-order Cortex-A53 cores is bound by memory bandwidth or by dequantisation; built a reproducible llama.cpp benchmark harness for T3 Gemstone O1 and Arduino UNO Q.
+  \item Preliminary results: 4 of 32 planned configurations measured on O1 (prefill/decode at 3 and 4 threads); designed STM32 + INA219 energy-per-token measurement and an extended roofline model that includes dequantisation cost.
+\end{itemize}
+\vspace{2pt}
 
-\Needspace{8\baselineskip}
-\section{Technical Skills}
-\textbf{Programming:} C/C++, Python, Bash/Shell, JavaScript, Java \\
-\textbf{Robotics:} ROS 2, Nav2, SLAM Toolbox, Gazebo, Docker, sensor integration, autonomous navigation \\
-\textbf{Embedded:} STM32, ARM architecture, GPIO/UART/PWM, RTOS concepts, Jetson \\
-\textbf{Tools:} Linux, Git, GitHub Actions, STM32CubeIDE, ST-LINK, FastAPI \\
-\textbf{Languages:} Turkish (Native), English (Professional)
+\Needspace{6\baselineskip}
+\entry{Terranova Autonomous UGV}{Feb - Jul 2026}
+      {Embedded Software Developer $\mid$ ROS 2, Gazebo, JavaScript}{}
+\begin{itemize}
+  \item Implemented ROS~2 nodes for IMU, LiDAR, ultrasonic and GPS sensors for a six-wheel rocker-bogie, skid-steering platform; contributed to the system architecture, technical reports and integration planning.
+  \item Created two custom Gazebo worlds for repeatable rover tests and a browser-based ground-control station with live vehicle markers, sensor cards and telemetry/control interfaces.
+\end{itemize}
+\vspace{2pt}
+
+\Needspace{6\baselineskip}
+\entry{Gökçen Rocket - AYBÜ Hezarfen Club}{Sep 2023 - Jun 2024}
+      {Avionics Team Member}{}
+\begin{itemize}
+  \item Researched and selected sensors for the avionics system, helped integrate the flight-control board and ran initial avionics tests; documented the system for Teknofest.
+\end{itemize}
+\vspace{2pt}
+
+\Needspace{6\baselineskip}
+\entry{STM32F103RB Embedded Systems Practice}{2024 - 2025}
+      {C, STM32 HAL, FreeRTOS, ARM Cortex-M3}{}
+\links{\href{https://github.com/alihaydarsucu/stm32f103-practices}{github.com/alihaydarsucu/stm32f103-practices}}
+\begin{itemize}
+  \item Implemented GPIO, UART, PWM, ADC, EXTI, I2C and FreeRTOS examples on the NUCLEO-F103RB as independently testable firmware, flashed and debugged over ST-LINK in STM32CubeIDE.
+\end{itemize}
+\vspace{2pt}
+
+\Needspace{6\baselineskip}
+\entry{FocusPath - Cross-Platform Focus Session Tracker}{2025 - 2026}
+      {C++, Qt, X11/Wayland, Windows, macOS}{}
+\links{\href{https://focuspath.me/}{focuspath.me} $\mid$ \href{https://github.com/alihaydarsucu/FocusPath}{github.com/alihaydarsucu/FocusPath}}
+\begin{itemize}
+  \item Qt desktop app that tracks the focused window on Linux (X11 and Wayland), Windows and macOS and reports focus rate, distraction timeline and per-app time; shipped AppImage, Windows installer and macOS builds through CI.
+\end{itemize}
+\vspace{2pt}
+
+\Needspace{5\baselineskip}
+\entry{GitHubPuller $\bullet$ Portfolio and Automated CV}{2024 - Present}
+      {Python, GTK4, libadwaita $\bullet$ LaTeX, GitHub Actions, HTML/CSS}{}
+\links{\href{https://github.com/alihaydarsucu/GitHubPuller}{github.com/alihaydarsucu/GitHubPuller} $\mid$ \href{https://github.com/alihaydarsucu/alihaydarsucu.github.io}{github.com/alihaydarsucu/alihaydarsucu.github.io}}
+\begin{itemize}
+  \item GitHubPuller: native GTK4/libadwaita utility for batch-cloning and updating many GitHub repositories from one interface.
+  \item Portfolio: bilingual static site whose CV is rebuilt from LaTeX and checked by a GitHub Actions workflow on every change.
+\end{itemize}
 
 \Needspace{7\baselineskip}
-\section{Certifications \& Achievements}
-\entry{Teknofest Success Certificate}{Nov 2025}{Teknofest}{Ranked 10th among 284 teams in the Mavi Vatan competition}
-\entry{Career Module Certificate}{Jul 2025}{MSMB - Mimar Sinan Mühendisler Birliği}{Professional career module}
-\entry{Data Science Bootcamp Certification}{Dec 2023}{Google Developer Students Community}{Python, NumPy, Pandas and Matplotlib}
+\section{Technical Skills}
+\textbf{Languages:} C/C++, Python, Bash, JavaScript, Java \\
+\textbf{Robotics:} ROS~2 (Humble), Nav2, SLAM Toolbox, Gazebo, RViz, sensor integration \\
+\textbf{Embedded:} STM32 HAL, FreeRTOS, ARM Cortex-M/A, NVIDIA Jetson, T3 Gemstone O1, GPIO/UART/I2C/PWM \\
+\textbf{Edge AI:} llama.cpp, Ollama, GGUF quantisation, FAISS, RAG, OpenCV \\
+\textbf{Tools:} Linux, Git, Docker, CMake, Qt, GitHub Actions, systemd \\
+\textbf{Spoken:} Turkish (Native), English (Professional)
 
-\ifmiddlemimce\else
-  \Needspace{5\baselineskip}
-  \section{Volunteering}
-  \entry{MİMCE Mühendisler Derneği}{Ankara, Türkiye}
-        {Secretary \& Member, University Council}{Sep 2025 - Present}
-  \begin{itemize}
-    \item Led Secretariat operations, managing formal communication with academic units and university council representatives.
-    \item Planned and coordinated engineering-focused events and student development activities with the council team.
-    \item Established structured record-keeping and follow-up processes to preserve continuity across council decisions.
-    \item \href{https://mimce.org/}{mimce.org}
-  \end{itemize}
-\fi
+\Needspace{5\baselineskip}
+\section{Achievements \& Certificates}
+\entry{Teknofest Mavi Vatan USV Competition - Finalist}{Nov 2025}
+      {Teknofest}{10th of 284 teams}
+\textbf{Other:} Data Science Bootcamp (Google Developer Students Community, Dec 2023), Career Module (MSMB, Jul 2025)
 
-\ifallcv
-  \Needspace{5\baselineskip}
-  \section{Research \& Presentations}
-  \entry{Language as a Tool: Challenge-Based Summer Bootcamp Model}{International / Türkiye}
-        {Co-author and Presenter}{2024 - 2025}
-  \begin{itemize}
-    \item ``Language as a Tool: A Challenge-Based Summer Bootcamp Model with Scrum Scaffolding to Develop Global Competencies'' - poster presented at the International Challenge-Based Learning Conference, Eindhoven University of Technology, Netherlands, Apr 2025.
-    \item ``Bootcamps: Language as a Tool to Develop Global Competencies'' - paper presented at the 6th FLE Joint Conference Unity in Diversity, Ankara, Türkiye, May 2025.
-    \item ``Language as a Tool: A Summer Bootcamp Model to Build Global Competencies'' - paper presented at the 6th International English for Specific Purposes Conference, METU, Türkiye, Nov 2024.
-    \item ``Fostering Autonomy through CLIL-Infused Bootcamps and Scrum Scaffolding'' - pre-recorded presentation at the 13th Lab Session on CLIL and Learner Autonomy, Kanda University of International Studies, Japan, Nov 2024.
-    \item ``Sharpen Your Arguments: Fallacy Fighters Workshop'' - paper presented at the 5th FLE Joint Conference Unity in Diversity, AYBÜ, Ankara, Türkiye, Jun 2024.
-    \item ``Beyond Self: E-Portfolios and Ecological L2 Motivation'' - paper presented at the 5th FLE Joint Conference Unity in Diversity, AYBÜ, Ankara, Türkiye, Jun 2024.
-  \end{itemize}
-\fi
+\Needspace{5\baselineskip}
+\section{Leadership \& Volunteering}
+\entry{MİMCE Mühendisler Derneği}{Ankara, Türkiye}
+      {Secretary \& Member, University Council}{Sep 2025 - Present}
+\links{\href{https://mimce.org/}{mimce.org}}
+\begin{itemize}
+  \item Ran secretariat operations and formal communication with academic units and university council representatives.
+  \item Planned and coordinated engineering events and student development activities; set up record-keeping and follow-up for council decisions.
+\end{itemize}
+
+\Needspace{5\baselineskip}
+\section{Presentations}
+Co-author and presenter, on the bootcamp model and language learning (2024 - 2025):
+\begin{itemize}
+  \item Challenge-Based Summer Bootcamp Model with Scrum Scaffolding - poster, International Challenge-Based Learning Conference, TU Eindhoven, Netherlands, Apr 2025.
+  \item Bootcamps: Language as a Tool to Develop Global Competencies - 6th FLE Joint Conference, Ankara, May 2025.
+  \item Language as a Tool: A Summer Bootcamp Model - 6th International ESP Conference, METU, Ankara, Nov 2024.
+  \item Fostering Autonomy through CLIL-Infused Bootcamps - 13th Lab Session on CLIL and Learner Autonomy, Kanda University, Japan (pre-recorded), Nov 2024.
+  \item Sharpen Your Arguments: Fallacy Fighters Workshop - 5th FLE Joint Conference, AYBÜ, Ankara, Jun 2024.
+  \item Beyond Self: E-Portfolios and Ecological L2 Motivation - 5th FLE Joint Conference, AYBÜ, Ankara, Jun 2024.
+\end{itemize}
 
 \end{document}
