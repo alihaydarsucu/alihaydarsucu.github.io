@@ -38,6 +38,11 @@ jobs:
           grep -q 'AYBÜ' cv.txt
           grep -q 'Göksu' cv.txt
           grep -q 'MİMCE' cv.txt
+          pdfinfo cv.pdf > info.txt
+          grep -q '^Page size: *595' info.txt                 # A4
+          grep -q '^Title: *Ali Haydar Sucu' info.txt
+          pages=$(awk '/^Pages:/{print $2}' info.txt)
+          test "$pages" -le 3
 
       - name: Copy CV to Assets directory
         run: |
@@ -53,6 +58,7 @@ jobs:
           sed -E -i "s|Assets/AliHaydarSucu_CV_[0-9]{2}_[0-9]{2}_[0-9]{4}\.pdf|Assets/AliHaydarSucu_CV_${date}.pdf|g" tr.html
 
       - name: Commit and push CV
+        if: github.event_name != 'pull_request'
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
