@@ -2,11 +2,11 @@ name: Generate CV
 
 on:
   push:
-    branches: [main, v2, v3, website-improvements]
+    branches: [v3]
     paths:
       - "cv/**" # Sadece cv klasöründeki değişiklikler için tetiklenir
   pull_request:
-    branches: [main, v2, v3]
+    branches: [v3]
     paths:
       - "cv/**" # Sadece cv klasöründeki değişiklikler için tetiklenir
   workflow_dispatch: # Manuel tetikleme için
