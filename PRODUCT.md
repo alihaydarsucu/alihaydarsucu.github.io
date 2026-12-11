@@ -27,7 +27,7 @@ Static site on GitHub Pages (alihaydarsucu.github.io), plain HTML/CSS/JS, no bui
 ## Brand Commitments
 - Lambda (Λ) mark with orange heartbeat pulse, including the intro animation (Images/Icons/*). Confirmed binding.
 - Theme toggle (light and dark). Confirmed binding.
-- Profile photo (Images/Profile.svg). Confirmed binding.
+- Profile photo (Images/Profile-320.webp, Images/Profile-640.webp). Confirmed binding.
 
 ## Evidence on Hand
 - CV content: cv/cv.tex (education, experience, projects, certifications, talks).
