@@ -32,7 +32,7 @@
     <link rel="alternate" hreflang="tr" href="https://alihaydarsucu.github.io/projeler" />
     
     <title>Projects | Ali Haydar Sucu</title>
-    <link rel="stylesheet" href="/style.css?v=20261209">
+    <link rel="stylesheet" href="/style.css?v=20261224">
     <link rel="icon" type="image/svg+xml" href="/Images/Icons/icon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="/Images/Icons/favicon-32x32.png">
     <link rel="apple-touch-icon" sizes="192x192" href="/Images/Icons/icon-192x192.png">
@@ -173,6 +173,24 @@
                     </div>
                 </div>
                 <div class="project-card" role="article">
+                    <div class="project-gallery" data-project-gallery tabindex="0" aria-label="Tonyukuk images">
+                        <div class="project-gallery-slides">
+                            <img class="project-gallery-slide is-active" src="/Images/Projects/tonyukuk-plan-en.webp" alt="Tonyukuk showing a plan to create a folder, waiting for approval" loading="lazy" decoding="async" width="1400" height="875">
+                            <img class="project-gallery-slide" data-src="/Images/Projects/tonyukuk-dashboard-en.webp" alt="Tonyukuk dashboard with processor, memory, network and temperature readings" loading="lazy" decoding="async" width="1400" height="875">
+                        </div>
+                        <button class="project-gallery-control project-gallery-prev" type="button" aria-label="Previous image"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                        <button class="project-gallery-control project-gallery-next" type="button" aria-label="Next image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+                        <span class="project-gallery-counter" aria-live="polite">1 / 2</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Tonyukuk: Local Linux Assistant</h3>
+                        <p>A Linux assistant and system panel in C++ and Qt 6/QML. A model running on the computer turns Turkish or English requests into plans, mostly from 91 predefined commands. Read-only and low-impact steps run directly; every other plan waits for your approval.</p>
+                        <div class="project-link-container">
+                            <a href="https://alihaydarsucu.github.io/Tonyukuk/en/" class="website" target="_blank" rel="noopener noreferrer" aria-label="Visit Tonyukuk website">Visit Website</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" role="article">
                     <div class="project-gallery" data-project-gallery tabindex="0" aria-label="Pusula GCS images">
                         <div class="project-gallery-slides">
                             <img class="project-gallery-slide is-active" src="/Images/Projects/pusula-gcs.webp" alt="Pusula GCS main screen" decoding="async" width="1400" height="788">
@@ -188,6 +206,7 @@
                         <p>Custom-built Ground Control Station software for real-time communication with the Göksu unmanned surface vehicle (USV). Features include telemetry, mission planning, and interactive mapping.</p>
                         <div class="project-link-container">
                             <a href="https://github.com/abdullah-aksoy/Pusula-GCS" class="project-link" aria-label="View Pusula GCS project on GitHub">View Project</a>
+                            <a href="/experience#pusula-usv" class="website" aria-label="See my role in the PUSULA USV team">My Role</a>
                         </div>
                     </div>
                 </div>
@@ -208,6 +227,25 @@
                         <div class="project-link-container">
                             <a href="https://github.com/alihaydarsucu/t3gemstone-bumin-ika" class="project-link" aria-label="View Autonomous Indoor Mapping project on GitHub">View Project</a>
                             <a href="https://www.youtube.com/watch?v=E8j7hgy3T6c" target="_blank" rel="noopener noreferrer" class="website" aria-label="Watch Autonomous Indoor Mapping demo video">Video</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" role="article">
+                    <div class="project-gallery" data-project-gallery tabindex="0" aria-label="AFLA images">
+                        <div class="project-gallery-slides">
+                            <img class="project-gallery-slide is-active" src="/Images/Projects/afla-figs.webp" alt="Simulated dried figs, one with spots glowing under UV light" loading="lazy" decoding="async" width="1400" height="875">
+                            <img class="project-gallery-slide" data-src="/Images/Projects/afla-light-phases.webp" alt="Simulated figs in the dark, under white light and under UV-A, with the ambient light removed in the last column" loading="lazy" decoding="async" width="1400" height="875">
+                            <img class="project-gallery-slide" data-src="/Images/Projects/afla-panel.webp" alt="AFLA operator panel during a simulation run" loading="lazy" decoding="async" width="1400" height="875">
+                        </div>
+                        <button class="project-gallery-control project-gallery-prev" type="button" aria-label="Previous image"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                        <button class="project-gallery-control project-gallery-next" type="button" aria-label="Next image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+                        <span class="project-gallery-counter" aria-live="polite">1 / 3</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>AFLA: Dried Fig Pre-Sorting</h3>
+                        <p>A team project for pre-sorting dried figs suspected of aflatoxin, using UV-A light and image processing on Arduino UNO Q. The full flow runs in a Gazebo simulation; it has not been tested with real figs yet. In progress, 2026.</p>
+                        <div class="project-link-container">
+                            <a href="https://github.com/AzraDeveli/AFLA" class="project-link" aria-label="View AFLA project on GitHub">View Project</a>
                         </div>
                     </div>
                 </div>
@@ -363,6 +401,6 @@
         <span class="sr-only">Back to top</span>
     </a>
 
-    <script src="/script.js?v=20261209"></script>
+    <script src="/script.js?v=20261224"></script>
 </body>
 </html>
