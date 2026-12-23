@@ -341,6 +341,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 const previewCard = sourceCard.cloneNode(true);
                 previewCard.classList.add('experience-preview-card');
                 previewCard.setAttribute('aria-hidden', 'true');
+                previewCard.removeAttribute('id');
                 previewCard.querySelectorAll('a, button').forEach(el => el.remove());
                 previewCard.querySelectorAll('input, select, textarea').forEach(el => el.remove());
                 previewCard.querySelectorAll('.experience-details ul').forEach(list => {
@@ -406,6 +407,15 @@ document.addEventListener('DOMContentLoaded', function() {
             });
 
             attachGroup(0);
+
+            // A linked entry may be collapsed: open groups until it shows, then scroll to it
+            const target = cards.find(card => card.id && `#${card.id}` === window.location.hash);
+            if (target) {
+                while (target.classList.contains('is-hidden-experience')) {
+                    container.querySelector('.experience-more-btn').click();
+                }
+                target.scrollIntoView();
+            }
         });
     }
 

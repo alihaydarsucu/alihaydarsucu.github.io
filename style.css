@@ -960,6 +960,11 @@ body:not(.logo-intro-active) .hero-trace path {
     padding: calc(var(--p) * 3.5);
 }
 
+/* Keep a linked entry clear of the sticky header */
+.experience-card[id] {
+    scroll-margin-top: calc(var(--p) * 13);
+}
+
 .experience-logo,
 .timeline-logo {
     width: calc(var(--p) * 9);
